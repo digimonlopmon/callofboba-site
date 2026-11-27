@@ -8,7 +8,7 @@
   var LANG = T.lang;
   var A = H.getAttribute('data-assets') || 'assets/';
   var reduceMQ = W.matchMedia('(prefers-reduced-motion: reduce)');
-  var DREAM_MIN_ESSENCE = 6;   // the 18 costliest recipes are "brought back from Dreamland"; 33 of 51 are visible by day
+  var DREAM_MIN_ESSENCE = 6;   // the 16 costliest recipes (as of Ver.0.0.4.7) are "brought back from Dreamland"; 35 of 51 are visible by day
 
   function $(id) { return D.getElementById(id); }
   function fmt(s, o) { return String(s).replace(/\{(\w+)\}/g, function (_, k) { return o[k] != null ? o[k] : ''; }); }
