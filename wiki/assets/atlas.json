@@ -8,7 +8,7 @@
 {
 "file": "atlas-1.png",
 "h": 345,
-"w": 512
+"w": 510
 }
 ],
 "icons": {
@@ -36,7 +36,7 @@
 "h": 8,
 "sprite": "spr_K_pc",
 "w": 7,
-"x": 0,
+"x": 18,
 "y": 337
 },
 "i00fa7f": {
@@ -180,7 +180,7 @@
 "h": 8,
 "sprite": "spr_item_crop_tapioca",
 "w": 16,
-"x": 427,
+"x": 443,
 "y": 326
 },
 "i06354e": {
@@ -261,7 +261,7 @@
 "h": 9,
 "sprite": "spr_mainMenu_map_headPortrait_NPC_0000",
 "w": 11,
-"x": 149,
+"x": 165,
 "y": 326
 },
 "i089f40": {
@@ -270,7 +270,7 @@
 "h": 9,
 "sprite": "spr_mainMenu_map_headPortrait_NPC_0002",
 "w": 11,
-"x": 161,
+"x": 177,
 "y": 326
 },
 "i08c0da": {
@@ -297,7 +297,7 @@
 "h": 8,
 "sprite": "spr_3_pc",
 "w": 7,
-"x": 8,
+"x": 26,
 "y": 337
 },
 "i0986d0": {
@@ -513,7 +513,7 @@
 "h": 12,
 "sprite": "spr_hardbody_crushedNuts",
 "w": 11,
-"x": 433,
+"x": 446,
 "y": 312
 },
 "i0f8729": {
@@ -675,7 +675,7 @@
 "h": 8,
 "sprite": "spr_escape_pc",
 "w": 13,
-"x": 444,
+"x": 460,
 "y": 326
 },
 "i15850e": {
@@ -702,7 +702,7 @@
 "h": 9,
 "sprite": "spr_gp_padd",
 "w": 8,
-"x": 367,
+"x": 383,
 "y": 326
 },
 "i1700ba": {
@@ -738,7 +738,7 @@
 "h": 9,
 "sprite": "spr_summary_beverageShop_satisfactionRating",
 "w": 11,
-"x": 173,
+"x": 189,
 "y": 326
 },
 "i17f8ca": {
@@ -765,7 +765,7 @@
 "h": 8,
 "sprite": "spr_E_pc",
 "w": 7,
-"x": 16,
+"x": 34,
 "y": 337
 },
 "i18859b": {
@@ -819,7 +819,7 @@
 "h": 9,
 "sprite": "spr_mainMenu_map_headPortrait_NPC_0008",
 "w": 11,
-"x": 185,
+"x": 201,
 "y": 326
 },
 "i19f40b": {
@@ -828,7 +828,7 @@
 "h": 8,
 "sprite": "spr_space_pc",
 "w": 9,
-"x": 472,
+"x": 488,
 "y": 326
 },
 "i1a40f5": {
@@ -900,7 +900,7 @@
 "h": 9,
 "sprite": "spr_mainMenu_map_headPortrait_NPC_0012",
 "w": 11,
-"x": 197,
+"x": 213,
 "y": 326
 },
 "i1d1ffb": {
@@ -1062,7 +1062,7 @@
 "h": 8,
 "sprite": "spr_gp_shoulderl_xbox",
 "w": 8,
-"x": 482,
+"x": 498,
 "y": 326
 },
 "i21d5ea": {
@@ -1224,7 +1224,7 @@
 "h": 8,
 "sprite": "spr_A_pc",
 "w": 7,
-"x": 24,
+"x": 42,
 "y": 337
 },
 "i2956e4": {
@@ -1314,7 +1314,7 @@
 "h": 10,
 "sprite": "spr_mainMenu_map_headPortrait_NPC_0017",
 "w": 11,
-"x": 13,
+"x": 29,
 "y": 326
 },
 "i2e082b": {
@@ -1404,7 +1404,7 @@
 "h": 9,
 "sprite": "spr_dungeonMenu_map_dungeonLevel",
 "w": 9,
-"x": 327,
+"x": 343,
 "y": 326
 },
 "i316006": {
@@ -1593,7 +1593,7 @@
 "h": 12,
 "sprite": "spr_mainMenu_map_headPortrait_NPC_0015",
 "w": 11,
-"x": 445,
+"x": 458,
 "y": 312
 },
 "i369871": {
@@ -1665,7 +1665,7 @@
 "h": 9,
 "sprite": "spr_gp_padr",
 "w": 8,
-"x": 376,
+"x": 392,
 "y": 326
 },
 "i3785ed": {
@@ -1773,7 +1773,7 @@
 "h": 9,
 "sprite": "spr_mainMenu_map_headPortrait_NPC_0003",
 "w": 11,
-"x": 209,
+"x": 225,
 "y": 326
 },
 "i3bac08": {
@@ -1890,7 +1890,7 @@
 "h": 9,
 "sprite": "spr_mwDown_pc",
 "w": 7,
-"x": 403,
+"x": 419,
 "y": 326
 },
 "i3fe1ed": {
@@ -1962,7 +1962,7 @@
 "h": 11,
 "sprite": "spr_mainMenu_map_headPortrait_NPC_0001",
 "w": 11,
-"x": 485,
+"x": 498,
 "y": 312
 },
 "i43d544": {
@@ -2016,7 +2016,7 @@
 "h": 8,
 "sprite": "spr_tab_pc",
 "w": 13,
-"x": 458,
+"x": 474,
 "y": 326
 },
 "i45e4df": {
@@ -2088,7 +2088,7 @@
 "h": 8,
 "sprite": "spr_gp_face4_xbox",
 "w": 7,
-"x": 32,
+"x": 50,
 "y": 337
 },
 "i48c041": {
@@ -2097,8 +2097,8 @@
 "h": 10,
 "sprite": "spr_mainMenu_map_headPortrait_NPC_0019",
 "w": 15,
-"x": 497,
-"y": 312
+"x": 0,
+"y": 326
 },
 "i48d652": {
 "atlas": 1,
@@ -2151,7 +2151,7 @@
 "h": 8,
 "sprite": "spr_arrowDown_pc",
 "w": 7,
-"x": 40,
+"x": 58,
 "y": 337
 },
 "i4b3b1c": {
@@ -2205,7 +2205,7 @@
 "h": 7,
 "sprite": "spr_hud_dreamEssence",
 "w": 7,
-"x": 266,
+"x": 284,
 "y": 337
 },
 "i516572": {
@@ -2259,7 +2259,7 @@
 "h": 9,
 "sprite": "spr_gp_axislv_down",
 "w": 12,
-"x": 97,
+"x": 113,
 "y": 326
 },
 "i521321": {
@@ -2322,7 +2322,7 @@
 "h": 8,
 "sprite": "spr_R_pc",
 "w": 7,
-"x": 48,
+"x": 66,
 "y": 337
 },
 "i548684": {
@@ -2358,7 +2358,7 @@
 "h": 10,
 "sprite": "spr_mainMenu_friendship_heart",
 "w": 12,
-"x": 0,
+"x": 16,
 "y": 326
 },
 "i55bfab": {
@@ -2367,7 +2367,7 @@
 "h": 9,
 "sprite": "spr_gp_axislv_up",
 "w": 12,
-"x": 110,
+"x": 126,
 "y": 326
 },
 "i55e9a2": {
@@ -2394,7 +2394,7 @@
 "h": 8,
 "sprite": "spr_arrowUp_pc",
 "w": 7,
-"x": 56,
+"x": 74,
 "y": 337
 },
 "i5660de": {
@@ -2430,7 +2430,7 @@
 "h": 8,
 "sprite": "spr_W_pc",
 "w": 7,
-"x": 64,
+"x": 82,
 "y": 337
 },
 "i58ed14": {
@@ -2475,7 +2475,7 @@
 "h": 7,
 "sprite": "spr_hud_dreamEssence",
 "w": 7,
-"x": 274,
+"x": 292,
 "y": 337
 },
 "i5ae8ae": {
@@ -2592,7 +2592,7 @@
 "h": 7,
 "sprite": "spr_mainMenu_map_headPortrait_NPC_0000",
 "w": 9,
-"x": 256,
+"x": 274,
 "y": 337
 },
 "i5fac00": {
@@ -2682,7 +2682,7 @@
 "h": 8,
 "sprite": "spr_4_pc",
 "w": 7,
-"x": 72,
+"x": 90,
 "y": 337
 },
 "i64260b": {
@@ -3096,7 +3096,7 @@
 "h": 9,
 "sprite": "spr_dungeonMenu_map_obtainedIngredients",
 "w": 11,
-"x": 221,
+"x": 237,
 "y": 326
 },
 "i70b77f": {
@@ -3105,7 +3105,7 @@
 "h": 9,
 "sprite": "spr_summary_beverageShop_satisfactionRating",
 "w": 11,
-"x": 233,
+"x": 249,
 "y": 326
 },
 "i7175a2": {
@@ -3132,7 +3132,7 @@
 "h": 9,
 "sprite": "spr_mainMenu_map_headPortrait_NPC_0018",
 "w": 11,
-"x": 245,
+"x": 261,
 "y": 326
 },
 "i71bc44": {
@@ -3150,7 +3150,7 @@
 "h": 10,
 "sprite": "spr_watermelonMerge_fruit_1",
 "w": 8,
-"x": 60,
+"x": 76,
 "y": 326
 },
 "i71c939": {
@@ -3312,7 +3312,7 @@
 "h": 9,
 "sprite": "spr_mainMenu_friendship_cake",
 "w": 10,
-"x": 305,
+"x": 321,
 "y": 326
 },
 "i775c76": {
@@ -3330,7 +3330,7 @@
 "h": 8,
 "sprite": "spr_gp_face2_xbox",
 "w": 7,
-"x": 80,
+"x": 98,
 "y": 337
 },
 "i788de8": {
@@ -3555,7 +3555,7 @@
 "h": 8,
 "sprite": "spr_gp_start_xbox",
 "w": 7,
-"x": 88,
+"x": 106,
 "y": 337
 },
 "i7dab1c": {
@@ -3798,7 +3798,7 @@
 "h": 7,
 "sprite": "spr_item_money",
 "w": 7,
-"x": 282,
+"x": 300,
 "y": 337
 },
 "i878b38": {
@@ -3834,7 +3834,7 @@
 "h": 9,
 "sprite": "spr_mwUp_pc",
 "w": 7,
-"x": 411,
+"x": 427,
 "y": 326
 },
 "i895f0a": {
@@ -3870,7 +3870,7 @@
 "h": 8,
 "sprite": "spr_arrowLeft_pc",
 "w": 7,
-"x": 96,
+"x": 114,
 "y": 337
 },
 "i8a9020": {
@@ -4023,7 +4023,7 @@
 "h": 9,
 "sprite": "spr_mainMenu_map_headPortrait_NPC_0011",
 "w": 11,
-"x": 257,
+"x": 273,
 "y": 326
 },
 "i920e1f": {
@@ -4086,7 +4086,7 @@
 "h": 8,
 "sprite": "spr_J_pc",
 "w": 7,
-"x": 104,
+"x": 122,
 "y": 337
 },
 "i943fab": {
@@ -4095,7 +4095,7 @@
 "h": 8,
 "sprite": "spr_W_pc",
 "w": 7,
-"x": 112,
+"x": 130,
 "y": 337
 },
 "i9454ec": {
@@ -4104,7 +4104,7 @@
 "h": 9,
 "sprite": "spr_dungeonMenu_map_defeatEnemies",
 "w": 9,
-"x": 337,
+"x": 353,
 "y": 326
 },
 "i94b269": {
@@ -4113,7 +4113,7 @@
 "h": 9,
 "sprite": "spr_mainMenu_map_headPortrait_NPC_0014",
 "w": 13,
-"x": 69,
+"x": 85,
 "y": 326
 },
 "i94fa9b": {
@@ -4176,7 +4176,7 @@
 "h": 8,
 "sprite": "spr_L_pc",
 "w": 7,
-"x": 120,
+"x": 138,
 "y": 337
 },
 "i972279": {
@@ -4185,7 +4185,7 @@
 "h": 9,
 "sprite": "spr_mainMenu_map_headPortrait_NPC_0006",
 "w": 11,
-"x": 269,
+"x": 285,
 "y": 326
 },
 "i972b37": {
@@ -4374,7 +4374,7 @@
 "h": 8,
 "sprite": "spr_2_pc",
 "w": 7,
-"x": 128,
+"x": 146,
 "y": 337
 },
 "i9e44c5": {
@@ -4437,7 +4437,7 @@
 "h": 9,
 "sprite": "spr_mbRight_pc",
 "w": 7,
-"x": 419,
+"x": 435,
 "y": 326
 },
 "ia14de6": {
@@ -4509,8 +4509,8 @@
 "h": 8,
 "sprite": "spr_gp_shoulderr_xbox",
 "w": 8,
-"x": 491,
-"y": 326
+"x": 0,
+"y": 337
 },
 "ia39ddf": {
 "atlas": 1,
@@ -4590,7 +4590,7 @@
 "h": 7,
 "sprite": "spr_item_arcadePoints",
 "w": 7,
-"x": 290,
+"x": 308,
 "y": 337
 },
 "ia850da": {
@@ -4680,7 +4680,7 @@
 "h": 8,
 "sprite": "spr_S_pc",
 "w": 7,
-"x": 136,
+"x": 154,
 "y": 337
 },
 "iaaf663": {
@@ -4707,7 +4707,7 @@
 "h": 8,
 "sprite": "spr_Q_pc",
 "w": 7,
-"x": 144,
+"x": 162,
 "y": 337
 },
 "iabec71": {
@@ -4752,7 +4752,7 @@
 "h": 9,
 "sprite": "spr_gp_axislh_right",
 "w": 12,
-"x": 123,
+"x": 139,
 "y": 326
 },
 "iac8563": {
@@ -4761,7 +4761,7 @@
 "h": 10,
 "sprite": "spr_mainMenu_map_headPortrait_NPC_0016",
 "w": 10,
-"x": 49,
+"x": 65,
 "y": 326
 },
 "iad184b": {
@@ -4842,7 +4842,7 @@
 "h": 8,
 "sprite": "spr_arrowRight_pc",
 "w": 7,
-"x": 152,
+"x": 170,
 "y": 337
 },
 "ib0530d": {
@@ -4860,7 +4860,7 @@
 "h": 12,
 "sprite": "spr_watermelonMerge_fruit_2",
 "w": 11,
-"x": 457,
+"x": 470,
 "y": 312
 },
 "ib14ed0": {
@@ -4878,7 +4878,7 @@
 "h": 8,
 "sprite": "spr_gp_face1_xbox",
 "w": 7,
-"x": 160,
+"x": 178,
 "y": 337
 },
 "ib1fa49": {
@@ -4923,7 +4923,7 @@
 "h": 9,
 "sprite": "spr_dungeonMenu_map_dungeonLevel",
 "w": 9,
-"x": 347,
+"x": 363,
 "y": 326
 },
 "ib47194": {
@@ -5031,7 +5031,7 @@
 "h": 8,
 "sprite": "spr_M_pc",
 "w": 7,
-"x": 168,
+"x": 186,
 "y": 337
 },
 "ib89f9c": {
@@ -5058,7 +5058,7 @@
 "h": 9,
 "sprite": "spr_mainMenu_map_headPortrait_NPC_0010",
 "w": 11,
-"x": 281,
+"x": 297,
 "y": 326
 },
 "ib9dbe4": {
@@ -5076,7 +5076,7 @@
 "h": 8,
 "sprite": "spr_C_pc",
 "w": 7,
-"x": 176,
+"x": 194,
 "y": 337
 },
 "ib9f81b": {
@@ -5193,7 +5193,7 @@
 "h": 9,
 "sprite": "spr_mainMenu_friendship_cake",
 "w": 10,
-"x": 316,
+"x": 332,
 "y": 326
 },
 "ibc1d7d": {
@@ -5346,7 +5346,7 @@
 "h": 8,
 "sprite": "spr_B_pc",
 "w": 7,
-"x": 184,
+"x": 202,
 "y": 337
 },
 "ic0cc11": {
@@ -5355,7 +5355,7 @@
 "h": 8,
 "sprite": "spr_gp_face3_xbox",
 "w": 7,
-"x": 192,
+"x": 210,
 "y": 337
 },
 "ic17ac5": {
@@ -5553,7 +5553,7 @@
 "h": 9,
 "sprite": "spr_mainMenu_map_headPortrait_NPC_0005",
 "w": 11,
-"x": 293,
+"x": 309,
 "y": 326
 },
 "ic8e886": {
@@ -5661,7 +5661,7 @@
 "h": 8,
 "sprite": "spr_1_pc",
 "w": 7,
-"x": 200,
+"x": 218,
 "y": 337
 },
 "icc9ffd": {
@@ -5751,7 +5751,7 @@
 "h": 8,
 "sprite": "spr_Z_pc",
 "w": 7,
-"x": 208,
+"x": 226,
 "y": 337
 },
 "ice4e66": {
@@ -5949,7 +5949,7 @@
 "h": 9,
 "sprite": "spr_dungeonMenu_map_defeatEnemies",
 "w": 9,
-"x": 357,
+"x": 373,
 "y": 326
 },
 "id3fbb2": {
@@ -5967,7 +5967,7 @@
 "h": 9,
 "sprite": "spr_gp_axislh_left",
 "w": 12,
-"x": 136,
+"x": 152,
 "y": 326
 },
 "id44c9d": {
@@ -6030,7 +6030,7 @@
 "h": 9,
 "sprite": "spr_mainMenu_map_headPortrait_NPC_0004",
 "w": 13,
-"x": 83,
+"x": 99,
 "y": 326
 },
 "id66efc": {
@@ -6075,7 +6075,7 @@
 "h": 9,
 "sprite": "spr_gp_padl",
 "w": 8,
-"x": 385,
+"x": 401,
 "y": 326
 },
 "id86265": {
@@ -6120,7 +6120,7 @@
 "h": 11,
 "sprite": "spr_mainMenu_map_headPortrait_NPC_0009",
 "w": 15,
-"x": 469,
+"x": 482,
 "y": 312
 },
 "ida14af": {
@@ -6345,7 +6345,7 @@
 "h": 8,
 "sprite": "spr_5_pc",
 "w": 7,
-"x": 216,
+"x": 234,
 "y": 337
 },
 "ie10015": {
@@ -6354,7 +6354,7 @@
 "h": 8,
 "sprite": "spr_gp_select_xbox",
 "w": 7,
-"x": 224,
+"x": 242,
 "y": 337
 },
 "ie11e7f": {
@@ -6417,7 +6417,7 @@
 "h": 9,
 "sprite": "spr_gp_padu",
 "w": 8,
-"x": 394,
+"x": 410,
 "y": 326
 },
 "ie4d5eb": {
@@ -6462,7 +6462,7 @@
 "h": 8,
 "sprite": "spr_D_pc",
 "w": 7,
-"x": 232,
+"x": 250,
 "y": 337
 },
 "ie705ff": {
@@ -6471,7 +6471,7 @@
 "h": 8,
 "sprite": "spr_6_pc",
 "w": 7,
-"x": 240,
+"x": 258,
 "y": 337
 },
 "ie71313": {
@@ -6507,7 +6507,7 @@
 "h": 10,
 "sprite": "spr_mainMenu_map_headPortrait_NPC_0007",
 "w": 11,
-"x": 25,
+"x": 41,
 "y": 326
 },
 "ie87617": {
@@ -6528,13 +6528,22 @@
 "x": 391,
 "y": 278
 },
+"ie91f7e": {
+"atlas": 1,
+"frame": 0,
+"h": 12,
+"sprite": "spr_item_tools_pickaxe",
+"w": 12,
+"x": 433,
+"y": 312
+},
 "ie9b539": {
 "atlas": 1,
 "frame": 0,
 "h": 7,
 "sprite": "spr_watermelonMerge_fruit_0",
 "w": 7,
-"x": 298,
+"x": 316,
 "y": 337
 },
 "ieb3aad": {
@@ -6552,7 +6561,7 @@
 "h": 10,
 "sprite": "spr_mainMenu_quest_sign",
 "w": 11,
-"x": 37,
+"x": 53,
 "y": 326
 },
 "iec6060": {
@@ -6777,7 +6786,7 @@
 "h": 8,
 "sprite": "spr_F_pc",
 "w": 7,
-"x": 248,
+"x": 266,
 "y": 337
 },
 "if56754": {
@@ -6885,8 +6894,8 @@
 "h": 8,
 "sprite": "spr_restore",
 "w": 8,
-"x": 500,
-"y": 326
+"x": 9,
+"y": 337
 },
 "if9e0d5": {
 "atlas": 1,
