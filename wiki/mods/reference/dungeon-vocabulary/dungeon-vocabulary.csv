@@ -1,0 +1,334 @@
+﻿位置,写法,参数,类型,最小,最大,默认,可选值,必填,说明,Notes
+枪 dungeon/guns,base,,,,,,,,克隆枪：原版弹药行（50 行之一）,Clone: one of the 50 vanilla ammo rows
+枪 dungeon/guns,set,,,,,,,,克隆枪：改这一类别的数字列（范围见 地牢_克隆枪可改列）,Clone: numeric columns of its type (ranges: dungeon clone columns table)
+枪 dungeon/guns,visual,,,,,,,,克隆枪：{sprite} 换子弹图,Clone: {sprite} replaces the bullet sprite
+枪 dungeon/guns,family,,,,,,,,组件枪必填：原版 12 种类别之一,"Component gun, required: one of the 12 vanilla types"
+枪 dungeon/guns,liquid,,,,,,,,液体枪：本作品或依赖作品的液体键（base 必须是原版饮料行）,Liquid gun: a liquid key of this work or a dependency (base must be a vanilla drink row)
+枪 dungeon/guns,tags,,,,,,,,最多 8 个名字（[a-z0-9_]，1–24 字符）,"Up to 8 names ([a-z0-9_], 1–24 characters)"
+枪 dungeon/guns,name,,,,,,,,名字的文字键（data/language_test）,Name text key (data/language_test)
+枪 dungeon/guns,describe,,,,,,,,说明的文字键,Description text key
+枪 dungeon/guns,icon,,,,,,,,图标：原版图名或 包ID:图ID,Icon: a vanilla sprite or packID:imageID
+枪 dungeon/guns,trigger,,,,,,,,组件枪必填：扳机,"Component gun, required: trigger"
+枪 dungeon/guns,fire,,,,,,,,组件枪必填：1–4 个发射模块,"Component gun, required: 1–4 fire modules"
+枪 dungeon/guns,ammo,,,,,,,,弹药；克隆枪只能写 magazine,Ammo; a clone may only write magazine
+枪 dungeon/guns,recoil,,,,,,,,后坐 0–10,Recoil 0–10
+枪 dungeon/guns,charge_slow,,,,,,,,蓄力时移动变慢,Slower movement while charging
+枪 dungeon/guns,muzzle_fx,,,,,,,,枪口粒子,Muzzle particles
+枪 dungeon/guns,body,,,,,,,,枪身图,Gun body sprite
+枪 dungeon/guns,sfx_fire,,,,,,,,开火音效：原版战斗音效之一,Fire sound: one of the vanilla combat sounds
+枪 dungeon/guns,pools,,,,,,,,{池: 权重}，权重 > 0，最大 1000,"{pool: weight}, weight > 0, at most 1000"
+枪 trigger,burst,cooldown,数,0.03,2,0.4,,,点射：一次连发 count 发,Burst: count shots per press
+枪 trigger,burst,count,整数,2,8,3,,,,
+枪 trigger,burst,interval,数,0.03,0.5,0.1,,,,
+枪 trigger,charge,min_ratio,数,0,1,0.2,,,蓄力：按住蓄力，松开（或蓄满自动）发射；min_ratio 以下不发,"Charge: hold, fire on release (or when full); nothing below min_ratio"
+枪 trigger,charge,release,选一个,,,manual,manual、auto,,,
+枪 trigger,charge,telegraph,选一个,,,none,none,,,
+枪 trigger,charge,time,数,0.1,5,1,,,,
+枪 trigger,full_auto,cooldown,数,0.03,2,0.2,,,全自动：按住连发,Full auto: hold to fire
+枪 trigger,semi_auto,cooldown,数,0.03,2,0.25,,,半自动：点一下打一发,Semi-auto: one shot per press
+枪 fire（发射模块）,fire[],angle,数,-180,180,0,,,,
+枪 fire（发射模块）,fire[],bullet,键（dungeon/bullets）,,,,,是,,
+枪 fire（发射模块）,fire[],offset,数,-32,32,0,,,,
+枪 fire（发射模块）,fire[],pattern,键（dungeon/patterns）,,,,,是,,
+枪 ammo,heat,descent,数,0,1,0.01,,,热量条（原版的过热）,Heat bar (the vanilla overheating)
+枪 ammo,heat,overheat_descent,数,0.001,1,0.01,,,,
+枪 ammo,heat,per_shot,数,0,1,0.1,,,,
+枪 ammo,magazine,auto,真假,,,true,,,弹匣：热量条位置显示弹匣格；reserve -1 = 备弹无限,Magazine: cells where the heat bar is; reserve -1 = unlimited
+枪 ammo,magazine,capacity,整数,1,99,6,,,,
+枪 ammo,magazine,reload,数,0.1,5,1,,,,
+枪 ammo,magazine,reserve,整数,-1,999,-1,,,,
+枪 ammo,none,,,,,,,,不耗弹（扳机间隔不能小于 0.15 秒）,No ammo (trigger cooldown at least 0.15 s)
+枪 charge_slow,charge_slow,move_mul,数,0,1,0.4,,,,
+枪 muzzle_fx,muzzle_fx,count,整数,1,16,1,,,,
+枪 muzzle_fx,muzzle_fx,fx,键（dungeon/fx）,,,,,是,,
+枪 body,body,length,数,0,64,15,,,,
+枪 body,body,offset,数,-16,32,6,,,,
+枪 body,body,sprite,图名,,,,,是,,
+子弹 dungeon/bullets,（数值）,critical_chance,数,0,1,,,,,
+子弹 dungeon/bullets,（数值）,damage,数,0,100,1,,,,
+子弹 dungeon/bullets,（数值）,diameter,数,2,200,8,,,,
+子弹 dungeon/bullets,（数值）,knockback,数,0,20,1,,,,
+子弹 dungeon/bullets,（数值）,speed,数,0,40,4,,,,
+子弹 dungeon/bullets,team,,选一个,,,player,player、enemy,,玩家方或敌方,Player side or enemy side
+子弹 dungeon/bullets,tags,,,,,,,,最多 8 个名字,Up to 8 names
+子弹 motion,accel,a,数,-1,1,0.05,,,加速,Accelerating
+子弹 motion,accel,curve,数,-10,10,0,,,,
+子弹 motion,accel,max,数,0,40,12,,,,
+子弹 motion,boomerang,out,数,16,400,120,,,飞出再飞回,Flies out and comes back
+子弹 motion,boomerang,return_speed,数,1,40,6,,,,
+子弹 motion,bounce_z,gravity,数,0.02,2,0.2,,,在地上弹跳,Hops along the ground
+子弹 motion,bounce_z,max,整数,1,12,3,,,,
+子弹 motion,bounce_z,restitution,数,0,1,0.6,,,,
+子弹 motion,bounce_z,zspeed,数,0.5,8,2,,,,
+子弹 motion,decel,decay,数,0.5,1,0.9,,,先快后慢,"Fast, then slowing"
+子弹 motion,decel,floor,数,0,40,0,,,,
+子弹 motion,decel,start_mult,数,1,10,6,,,,
+子弹 motion,float,drift,数,0,1,0.3,,,漂浮,Floating
+子弹 motion,float,speed,数,0,8,0.6,,,,
+子弹 motion,homing,delay,数,0,2,0,,,追踪（只能叠在另一种运动上面）,Homing (only as a layer on another motion)
+子弹 motion,homing,radius,数,16,400,140,,,,
+子弹 motion,homing,retarget,整数,6,120,8,,,,
+子弹 motion,homing,turn,数,0,20,4,,,,
+子弹 motion,keyframes,keys,关键帧列表,1,4,,,,按时间改速度和方向（单独使用）,Speed and direction changes over time (alone)
+子弹 motion,linear,,,,,,,,直线,Straight line
+子弹 motion,lob,gravity,数,0.02,2,0.2,,,抛物线，落地触发 on_land（单独使用）,"Lobbed arc, on_land when it lands (alone)"
+子弹 motion,lob,z,数,4,96,24,,,,
+子弹 motion,orbit,around,选一个,,,player,owner、player、point,,绕着转（单独使用）,Orbits (alone)
+子弹 motion,orbit,omega,数,-20,20,4,,,,
+子弹 motion,orbit,radius,数,8,200,32,,,,
+子弹 motion,wiggle,amp,数,0,32,6,,,左右摆动,Wiggling sideways
+子弹 motion,wiggle,freq,数,0,10,2,,,,
+子弹 collision,circle,diameter,数,2,200,8,,,圆形碰撞（默认）,Circle collision (default)
+子弹 collision,ignore_walls,,,,,,,,穿墙,Passes walls
+子弹 collision,sweep,width,数,1,32,2,,,扫掠碰撞：快子弹不穿墙,Swept collision: fast bullets do not tunnel
+子弹 on_wall,destroy,,,,,,,,撞墙消失（默认）,Destroyed by walls (default)
+子弹 on_wall,reflect,damage_add,数,0,5,0,,,撞墙反弹,Bounces off walls
+子弹 on_wall,reflect,max,整数,1,20,1,,,,
+子弹 on_wall,reflect,speed_mul,数,0.5,1.5,1,,,,
+子弹 on_wall,stop,duration,数,0,10,0.5,,,撞墙停住，然后消失,"Stops at the wall, then expires"
+子弹 on_wall,stop,then,选一个,,,expire,expire,,,
+子弹 on_enemy,chain,falloff,数,0.1,1,0.8,,,跳到附近的敌人,Chains to nearby enemies
+子弹 on_enemy,chain,jumps,整数,1,4,2,,,,
+子弹 on_enemy,chain,radius,数,16,200,90,,,,
+子弹 on_enemy,destroy,,,,,,,,打中就消失（默认）,Destroyed on hit (default)
+子弹 on_enemy,pierce,boss_hits_max,整数,-1,20,-1,,,穿透 n 个敌人,Pierces n enemies
+子弹 on_enemy,pierce,damage_add,数,0,5,0,,,,
+子弹 on_enemy,pierce,n,整数,1,99,1,,,,
+子弹 on_enemy,reflect,speed_mul,数,0.5,1.5,1,,,从敌人身上弹开,Bounces off enemies
+子弹 on_enemy,saw,duration,数,0.05,10,1,,,停在敌人身上持续切割,Stays on the enemy and keeps cutting
+子弹 on_enemy,saw,tick,数,0.05,1,0.25,,,,
+子弹 life,bounces,n,整数,1,50,3,,,反弹这么多次后消失,Expires after this many bounces
+子弹 life,duration,duration,数,0.05,20,2,,,这么多秒后消失,Expires after this many seconds
+子弹 life,duration,fade,数,0,2,0,,,,
+子弹 life,range,range,数,8,2000,300,,,飞够这么远消失,Expires after this distance
+子弹 life,room_bounds,,,,,,,,出房间就消失,Expires outside the room
+子弹 life,speed_floor,min,数,0,40,0.2,,,速度低于 min 消失,Expires below this speed
+子弹 tick,periodic,cd,数,0.05,2,0.25,,,每隔 cd 秒对碰到的敌人再结算一次伤害,Deals its damage again to touching enemies every cd seconds
+子弹 on_tick,on_tick[],every,数,0.05,2,0.2,,是,最多 2 项；do 只能是 spawn 或 play_pattern,Up to 2 items; do is spawn or play_pattern
+子弹 on_tick,on_tick[],max_times,整数,1,32,1,,,,
+子弹派生槽,on_break,,,,,,,,可用：spawn、explode、signal,"Allowed: spawn, explode, signal"
+子弹派生槽,on_expire,,,,,,,,可用：spawn、explode、signal、play_pattern,"Allowed: spawn, explode, signal, play_pattern"
+子弹派生槽,on_hit,,,,,,,,可用：spawn、explode、status、signal,"Allowed: spawn, explode, status, signal"
+子弹派生槽,on_kill,,,,,,,,可用：spawn、explode、signal,"Allowed: spawn, explode, signal"
+子弹派生槽,on_land,,,,,,,,可用：spawn、explode、signal,"Allowed: spawn, explode, signal"
+子弹派生槽,on_wall_fx,,,,,,,,可用：spawn、explode、signal,"Allowed: spawn, explode, signal"
+子弹派生,explode,damage,数,0,100,1,,,爆炸,Explosion
+子弹派生,explode,damage_frame,整数,0,30,0,,,,
+子弹派生,explode,fx,键（dungeon/fx）,,,,,,,
+子弹派生,explode,knockback,数,0,20,2,,,,
+子弹派生,explode,radius,数,8,200,24,,,,
+子弹派生,play_pattern,bullet,键（dungeon/bullets）,,,,,,按图样再发一轮,Fires a pattern
+子弹派生,play_pattern,pattern,键（dungeon/patterns）,,,,,,,
+子弹派生,signal,cooldown,数,0.25,60,0.25,,,给本作品的 Lua 发信号,Signals the work's Lua
+子弹派生,signal,name,名字 [a-z0-9_],,,,,,,
+子弹派生,spawn,bullet,键（dungeon/bullets）,,,,,,派生子弹（碎片）,Spawns bullets (shards)
+子弹派生,spawn,cone,数,0,360,0,,,,
+子弹派生,spawn,count,整数,1,12,1,,,,
+子弹派生,spawn,inherit,选一个,,,none,none、speed、damage,,,
+子弹派生,status,chance,数,0,1,1,,,挂状态,Applies a status
+子弹派生,status,id,状态键（Buff_…）,,,,,,,
+子弹派生,status,stacks,整数,1,5,1,,,,
+子弹 visual,visual,blend,#RRGGBB,,,,,,,
+子弹 visual,visual,destroy_fx,键（dungeon/fx）,,,,,,,
+子弹 visual,visual,dirs,选一个,,,1,1、8,,,
+子弹 visual,visual,hit_fx,键（dungeon/fx）,,,,,,,
+子弹 visual,visual,scale,数,0.1,4,1,,,,
+子弹 visual,visual,spin,数,-40,40,0,,,,
+子弹 visual,visual,sprite,图名,,,,,是,,
+子弹 visual,visual,trail,拖尾对象,,,,,,,
+子弹 visual,visual,wall_fx,键（dungeon/fx）,,,,,,,
+子弹 visual.trail,trail,fx,键（dungeon/fx）,,,,,是,,
+子弹 visual.trail,trail,interval,整数,1,30,3,,,,
+子弹 audio,audio,explode,原版音效名,,,,,,,
+子弹 audio,audio,hit,原版音效名,,,,,,,
+子弹 audio,audio,rebound,原版音效名,,,,,,,
+子弹 motion keyframes,keys[],accel,数,-1,1,,,,,
+子弹 motion keyframes,keys[],angle,数,-360,360,,,,,
+子弹 motion keyframes,keys[],at,数,0,10,0,,是,,
+子弹 motion keyframes,keys[],speed,数,0,40,,,,,
+子弹 motion keyframes,keys[],turn_rate,数,0,40,,,,,
+子弹 motion keyframes,keys[],turn_to,选一个,,,keep,player、angle、keep、owner、enemy,,,
+图样 dungeon/patterns,aimed,count,整数,1,36,1,,,,
+图样 dungeon/patterns,aimed,lead,数,0,1,0,,,,
+图样 dungeon/patterns,aimed,spread,数,0,360,0,,,,
+图样 dungeon/patterns,area_scatter,count,整数,1,24,4,,,,
+图样 dungeon/patterns,area_scatter,min_gap,数,0,64,8,,,,
+图样 dungeon/patterns,area_scatter,radius,数,8,200,40,,,,
+图样 dungeon/patterns,area_scatter,range,数,16,400,120,,,,
+图样 dungeon/patterns,area_scatter,tries,整数,1,20,20,,,,
+图样 dungeon/patterns,compose,steps,步骤列表,1,8,,,,,
+图样 dungeon/patterns,cone_random,angle,数,0,360,30,,,,
+图样 dungeon/patterns,cone_random,count,整数,1,36,3,,,,
+图样 dungeon/patterns,cone_random,speed_jitter,数,0,1,0,,,,
+图样 dungeon/patterns,fan,angle,数,0,360,30,,,,
+图样 dungeon/patterns,fan,count,整数,1,36,3,,,,
+图样 dungeon/patterns,fan,jitter,数,0,30,0,,,,
+图样 dungeon/patterns,ring,arms,整数,1,36,1,,,,
+图样 dungeon/patterns,ring,array_spread,数,0,360,0,,,,
+图样 dungeon/patterns,ring,ellipse_x,数,0,64,0,,,,
+图样 dungeon/patterns,ring,ellipse_y,数,0,64,0,,,,
+图样 dungeon/patterns,ring,max_spin,数,0,90,0,,,,
+图样 dungeon/patterns,ring,offset_x,数,-64,64,0,,,,
+图样 dungeon/patterns,ring,offset_y,数,-64,64,0,,,,
+图样 dungeon/patterns,ring,per_arm,整数,1,36,1,,,,
+图样 dungeon/patterns,ring,reverse,真假,,,false,,,,
+图样 dungeon/patterns,ring,spin,数,-90,90,0,,,,
+图样 dungeon/patterns,ring,spin_accel,数,-10,10,0,,,,
+图样 dungeon/patterns,ring,spread,数,0,360,0,,,,
+图样 dungeon/patterns,ring,start_angle,数,-360,360,0,,,,
+图样 dungeon/patterns,sequence,count,整数,2,12,3,,,,
+图样 dungeon/patterns,sequence,interval,数,0.03,0.5,0.1,,,,
+图样 dungeon/patterns,sequence,lateral,数,0,16,0,,,,
+图样 dungeon/patterns,single,lateral,数,0,16,0,,,,
+图样 dungeon/patterns,spiral,arms,整数,1,36,1,,,,
+图样 dungeon/patterns,spiral,array_spread,数,0,360,0,,,,
+图样 dungeon/patterns,spiral,ellipse_x,数,0,64,0,,,,
+图样 dungeon/patterns,spiral,ellipse_y,数,0,64,0,,,,
+图样 dungeon/patterns,spiral,max_spin,数,0,90,0,,,,
+图样 dungeon/patterns,spiral,offset_x,数,-64,64,0,,,,
+图样 dungeon/patterns,spiral,offset_y,数,-64,64,0,,,,
+图样 dungeon/patterns,spiral,per_arm,整数,1,36,1,,,,
+图样 dungeon/patterns,spiral,reverse,真假,,,false,,,,
+图样 dungeon/patterns,spiral,spin,数,-90,90,0,,,,
+图样 dungeon/patterns,spiral,spin_accel,数,-10,10,0,,,,
+图样 dungeon/patterns,spiral,spread,数,0,360,0,,,,
+图样 dungeon/patterns,spiral,start_angle,数,-360,360,0,,,,
+图样 dungeon/patterns,swing,arc,数,15,360,120,,,,
+图样 dungeon/patterns,swing,damage_mul,数,0.1,5,1,,,,
+图样 dungeon/patterns,swing,frames,整数,2,30,8,,,,
+图样 dungeon/patterns,swing,radius,数,8,96,28,,,,
+图样 dungeon/patterns,swing,sprite,图名,,,,,,,
+图样 dungeon/patterns,wave,amp,数,0,90,20,,,,
+图样 dungeon/patterns,wave,angle,数,0,360,60,,,,
+图样 dungeon/patterns,wave,count,整数,1,36,5,,,,
+图样 dungeon/patterns,wave,freq,数,0,10,1,,,,
+图样 compose 步骤,steps[],angle_offset,数,-360,360,0,,,,
+图样 compose 步骤,steps[],delay,数,0,2,0,,,,
+图样 compose 步骤,steps[],pattern,键（dungeon/patterns）,,,,,是,,
+粒子 dungeon/fx,fx,alpha,"[开始, 结束]",0,1,,,,,
+粒子 dungeon/fx,fx,animate,真假,,,true,,,,
+粒子 dungeon/fx,fx,color,#RRGGBB,,,,,,,
+粒子 dungeon/fx,fx,direction,"[最小, 最大]",-360,720,,,,,
+粒子 dungeon/fx,fx,gravity,数,0,2,0,,,,
+粒子 dungeon/fx,fx,life,"[最小, 最大]",1,600,,,,,
+粒子 dungeon/fx,fx,orientation,"[最小, 最大]",-360,720,,,,,
+粒子 dungeon/fx,fx,size,"[最小, 最大]",0.05,8,,,,,
+粒子 dungeon/fx,fx,size_incr,数,-1,1,0,,,,
+粒子 dungeon/fx,fx,speed,"[最小, 最大]",0,20,,,,,
+粒子 dungeon/fx,fx,sprite,图名,,,,,是,,
+粒子 dungeon/fx,fx,stretch,真假,,,true,,,,
+粒子 dungeon/fx,fx,system,选一个,,,top,top、second_top、bottom,,,
+组件 触发 on,card_pick,,,,,,,,选了一张卡片,A card is picked
+组件 触发 on,death,,,,,,,,玩家倒下之前（只能用 revive）；只能用：revive,Just before the player falls (revive only); only: revive
+组件 触发 on,drop,,,,,,,,失去一个道具（被换下或移除）,An item is lost (swapped out or removed)
+组件 触发 on,fire,,,,,,,,组件枪开火；只能用：add_heat、apply_status、signal、spawn_projectile,"A component gun fires; only: add_heat, apply_status, signal, spawn_projectile"
+组件 触发 on,floor_start,,,,,,,,一晚开始（进入梦境）,A night starts (entering the dream)
+组件 触发 on,hit,,,,,,,,子弹打中敌人；只能用：apply_status、heal、signal,"A bullet hits an enemy; only: apply_status, heal, signal"
+组件 触发 on,hurt,,,,,,,,玩家受伤（护盾先挡）,The player is hurt (the shield takes it first)
+组件 触发 on,interval,,,,,,,,每 0.5 秒一次,Every 0.5 seconds
+组件 触发 on,kill,,,,,,,,一个敌人倒下；不能用：grant_item、offer_cards,"An enemy is defeated; not: grant_item, offer_cards"
+组件 触发 on,low_health,,,,,,,,生命低于上限的四分之一（每晚一次）,Health falls below a quarter of the maximum (once a night)
+组件 触发 on,overheat,,,,,,,,组件枪过热,A component gun overheats
+组件 触发 on,pickup,,,,,,,,拿到一个道具,An item is taken
+组件 触发 on,reload,,,,,,,,组件枪换弹；只能用：apply_status、knockback_wave、play_pattern、signal、spawn_projectile,"A component gun reloads; only: apply_status, knockback_wave, play_pattern, signal, spawn_projectile"
+组件 触发 on,roll_end,,,,,,,,翻滚结束,A roll ends
+组件 触发 on,roll_start,,,,,,,,翻滚开始,A roll starts
+组件 触发 on,room_clear,,,,,,,,清空一间房,A room is cleared
+组件 触发 on,room_enter,,,,,,,,这一晚第一次走进一间房,First entry into a room this night
+组件 触发 on,use,,,,,,,,用了主动道具或消耗品,An active item or consumable is used
+组件,every,,整数,1,1000,1,,,第 n 次触发才执行一次（interval 每 0.5 秒算一次）,Runs on every n-th firing (interval counts every 0.5 s)
+组件,cooldown,,数,0,600,0,,,两次执行之间至少隔这么多秒,At least this many seconds between two runs
+组件,if,,,,,,,,最多 8 个条件，全部成立才执行,"Up to 8 conditions, all must hold"
+组件,do,,,,,,,是,1–4 个动作,1–4 actions
+组件 条件 if,chance,,数,0,1,,,,按概率成立,Holds with this probability
+组件 条件 if,depth,,,,,,,,这一版不执行：写了会让作品暂停,Not run by this build: the work is paused
+组件 条件 if,family,,,,,,,,手里的枪属于列出的类别之一（1–12 个）,The gun in hand is of one of the listed types (1–12)
+组件 条件 if,gun,,,,,,,,手里的枪是列出的枪之一（1–16 个枪键）,The gun in hand is one of the listed guns (1–16 gun keys)
+组件 条件 if,has,,,,,,,,拿着道具、卡片、枪，或某个标签的东西有几件（见 has 的参数）,"Holds items, cards, guns, or n things with a tag (see the has parameters)"
+组件 条件 if,hp_below,,,,,,,,这一版不执行：写了会让作品暂停,Not run by this build: the work is paused
+组件 条件 if,level,,,,,,,,这一版不执行：写了会让作品暂停,Not run by this build: the work is paused
+组件 条件 if,room_type,,,,,,,,这一版不执行：写了会让作品暂停,Not run by this build: the work is paused
+组件 条件 if,when,,,,,,,,这一版不执行：写了会让作品暂停,Not run by this build: the work is paused
+组件 条件 has,has,item,,,,,,,道具键或键的列表（1–16）,Item key or list of keys (1–16)
+组件 条件 has,has,card,,,,,,,卡片键或键的列表（原版卡也行）,Card key or list (vanilla cards too)
+组件 条件 has,has,gun,,,,,,,枪键或键的列表（主武器或副武器里；原版也行）,Gun key or list (in either slot; vanilla too)
+组件 条件 has,has,tag,,,,,,,标签：数拿着的道具和两个武器槽里的枪,Tag: counts held items and the guns in both slots
+组件 条件 has,has,count,,,,,,,至少几件（1–16，默认 1；不能超过列出的键数）,"At least this many (1–16, default 1; not more than the listed keys)"
+组件 动作 do,add_ammo,n,整数,1,999,,,,补弹匣,Refills magazine rounds
+组件 动作 do,add_ammo,pct,数,0,1,,,,,
+组件 动作 do,add_ammo,slot,选一个,,,main,main、sub,,,
+组件 动作 do,add_charge,n,整数,1,12,,,,给主动道具充能,Charges the active item
+组件 动作 do,add_heat,slot,选一个,,,main,main、sub,,加或减热量,Adds or removes heat
+组件 动作 do,add_heat,value,数,-1,1,0,,,,
+组件 动作 do,add_shield,n,整数,1,10,,,是,加护盾,Adds shield
+组件 动作 do,apply_status,id,状态键（Buff_…）,,,,,是,挂状态,Applies a status
+组件 动作 do,apply_status,radius,数,8,400,80,,,,
+组件 动作 do,apply_status,target,选一个,,,self,self、nearest、radius,,,
+组件 动作 do,clear_enemy_bullets,radius,数,8,400,120,,,消除半径内的敌方子弹,Clears enemy bullets within the radius
+组件 动作 do,grant_card,id,键（dungeon/cards）,,,,,是,直接给一张卡（或升一级）,Gives a card (or one level more)
+组件 动作 do,grant_card,level,整数,1,5,,,,,
+组件 动作 do,grant_gun,id,键（dungeon/guns）,,,,,是,直接给一把枪（放进对应武器槽）,Gives a gun (into its slot)
+组件 动作 do,grant_item,id,键（dungeon/items）,,,,,是,直接给一个道具,Gives an item
+组件 动作 do,heal,n,数,0.1,99,,,,回血,Heals
+组件 动作 do,heal,pct,数,0,1,,,,,
+组件 动作 do,invulnerable,sec,数,0.05,3,1,,,短暂无敌,Brief invulnerability
+组件 动作 do,knockback_wave,radius,数,8,400,80,,,推开身边的敌人,Pushes nearby enemies away
+组件 动作 do,knockback_wave,speed,数,0,20,6,,,,
+组件 动作 do,offer_cards,count,整数,1,5,,,,打开选卡画面（卡片池）,Opens a card screen (a card pool)
+组件 动作 do,offer_cards,pool,键（dungeon/pools）,,,,,是,,
+组件 动作 do,play_pattern,bullet,键（dungeon/bullets）,,,,,是,按图样发一轮子弹,Fires a pattern
+组件 动作 do,play_pattern,from,选一个,,,player,player、target,,,
+组件 动作 do,play_pattern,pattern,键（dungeon/patterns）,,,,,是,,
+组件 动作 do,remove_item,id,键（dungeon/items）,,,,,是,拿走一个道具,Removes an item
+组件 动作 do,reroll_offer,,,,,,,,当前房间的道具台重抽,Rerolls the item pedestals of this room
+组件 动作 do,reveal_map,,,,,,,,揭开本层地图,Reveals this floor's map
+组件 动作 do,revive,pct,数,0.1,1,,,是,倒下时站起来（只能用在 death 触发）,Get back up when falling (death trigger only)
+组件 动作 do,signal,cooldown,数,0.25,60,0.25,,,给本作品的 Lua 发信号,Signals the work's Lua
+组件 动作 do,signal,name,名字 [a-z0-9_],,,,,是,,
+组件 动作 do,spawn_pickup,id,键（dungeon/pickups）,,,,,是,掉拾取物（core.restore 回血心、core.souls 梦境精华、作品的拾取物；不能用 core.ingredient）,"Drops a pickup (core.restore heart, core.souls Dream Essence, a work's pickup; not core.ingredient)"
+组件 动作 do,spawn_pickup,n,整数,1,4,,,,,
+组件 动作 do,spawn_projectile,bullet,键（dungeon/bullets）,,,,,是,发子弹,Fires bullets
+组件 动作 do,spawn_projectile,count,整数,1,12,1,,,,
+组件 动作 do,spawn_projectile,from,选一个,,,player,player、target,,,
+组件 动作 do,spawn_projectile,spread,数,0,360,0,,,,
+组件 动作 do,spawn_puddle,at,选一个,,,self,self、target,,放一摊水洼（作品液体或原版饮料行）,Spawns a puddle (a work liquid or a vanilla drink row)
+组件 动作 do,spawn_puddle,liquid,键（dungeon/liquids|vanilla liquid row）,,,,,是,,
+组件 动作 do,spawn_puddle,scale,数,0.25,4,,,,,
+组件 动作 do,spawn_terrain,at,选一个,,,self,self、target,,放一块地形,Spawns a terrain
+组件 动作 do,spawn_terrain,count,整数,1,4,,,,,
+组件 动作 do,spawn_terrain,terrain,键（dungeon/terrains）,,,,,是,,
+弹体修饰 projectile_mods,blend,color,#RRGGBB,,,,,是,,
+弹体修饰 projectile_mods,homing,radius,数,16,400,,,,,
+弹体修饰 projectile_mods,homing,turn,数,0,10,,,,,
+弹体修饰 projectile_mods,ignore_walls,,,,,,,,,
+弹体修饰 projectile_mods,on_expire,do,,,,,,是,可用：explode、spawn,"Allowed: explode, spawn"
+弹体修饰 projectile_mods,on_hit,do,,,,,,是,可用：explode、spawn、status,"Allowed: explode, spawn, status"
+弹体修饰 projectile_mods,pierce,add,整数,1,5,,,,,
+弹体修饰 projectile_mods,reflect,add,整数,1,5,,,,,
+弹体修饰 projectile_mods,trail,fx,键（dungeon/fx）,,,,,是,,
+Lua 效果,dungeon.add_ammo,,,,,,,,参数同动作 add_ammo,Parameters as the action add_ammo
+Lua 效果,dungeon.add_charge,,,,,,,,参数同动作 add_charge,Parameters as the action add_charge
+Lua 效果,dungeon.add_heat,,,,,,,,参数同动作 add_heat,Parameters as the action add_heat
+Lua 效果,dungeon.add_shield,,,,,,,,参数同动作 add_shield,Parameters as the action add_shield
+Lua 效果,dungeon.apply_status,,,,,,,,参数同动作 apply_status,Parameters as the action apply_status
+Lua 效果,dungeon.grant_card,,,,,,,,参数同动作 grant_card,Parameters as the action grant_card
+Lua 效果,dungeon.grant_gun,,,,,,,,参数同动作 grant_gun,Parameters as the action grant_gun
+Lua 效果,dungeon.grant_item,,,,,,,,参数同动作 grant_item；dungeon.signal 不能回它,Parameters as the action grant_item; not from dungeon.signal
+Lua 效果,dungeon.heal,,,,,,,,参数同动作 heal,Parameters as the action heal
+Lua 效果,dungeon.offer_cards,,,,,,,,参数同动作 offer_cards；dungeon.signal 不能回它,Parameters as the action offer_cards; not from dungeon.signal
+Lua 效果,dungeon.play_pattern,,,,,,,,参数同动作 play_pattern,Parameters as the action play_pattern
+Lua 效果,dungeon.remove_item,,,,,,,,参数同动作 remove_item,Parameters as the action remove_item
+Lua 效果,dungeon.reveal_map,,,,,,,,参数同动作 reveal_map,Parameters as the action reveal_map
+Lua 效果,dungeon.spawn_pickup,,,,,,,,参数同动作 spawn_pickup；n 最多 4,Parameters as the action spawn_pickup; n at most 4
+Lua 效果,dungeon.spawn_projectile,,,,,,,,参数同动作 spawn_projectile；count 最多 12,Parameters as the action spawn_projectile; count at most 12
+Lua 效果,dungeon.spawn_puddle,,,,,,,,参数同动作 spawn_puddle,Parameters as the action spawn_puddle
+Lua 效果,dungeon.spawn_terrain,,,,,,,,参数同动作 spawn_terrain；count 最多 4,Parameters as the action spawn_terrain; count at most 4
+Lua 钩子,dungeon.floor_started,,,,,,,,上下文：level、rooms、loadout、night；最多回 16 条效果,"Context: level, rooms, loadout, night; up to 16 effects"
+Lua 钩子,dungeon.floor_ended,,,,,,,,上下文：level、outcome、rooms_cleared、kills、kills_by_enemy、time、items；只通知，不回效果,"Context: level, outcome, rooms_cleared, kills, kills_by_enemy, time, items; notification only"
+Lua 钩子,dungeon.room_entered,,,,,,,,上下文：room、type、depth、enemies、rooms_entered；最多回 16 条效果,"Context: room, type, depth, enemies, rooms_entered; up to 16 effects"
+Lua 钩子,dungeon.room_cleared,,,,,,,,上下文：room、type、depth、kills、kills_by_enemy、time、damage_taken、night_kills、rooms_cleared；最多回 16 条效果,"Context: room, type, depth, kills, kills_by_enemy, time, damage_taken, night_kills, rooms_cleared; up to 16 effects"
+Lua 钩子,dungeon.signal,,,,,,,,上下文：signals；最多回 16 条效果,Context: signals; up to 16 effects
+Lua 钩子,dungeon.pool_draw,,,,,,,,上下文：pool、candidates、count、state；回 {weights = {...}},"Context: pool, candidates, count, state; replies {weights = {...}}"
+Lua 钩子,dungeon.card_picked,,,,,,,,上下文：card、level、own；最多回 8 条效果,"Context: card, level, own; up to 8 effects"
+Lua 钩子,dungeon.item_picked,,,,,,,,上下文：item、source、own；最多回 8 条效果,"Context: item, source, own; up to 8 effects"
+Lua 钩子,dungeon.item_used,,,,,,,,上下文：item、slot、charge；最多回 16 条效果,"Context: item, slot, charge; up to 16 effects"

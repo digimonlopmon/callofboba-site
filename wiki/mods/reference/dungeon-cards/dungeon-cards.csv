@@ -1,0 +1,36 @@
+﻿PassiveSkill_ID,中文名,English,最高等级,适用弹药,Ammo,1级效果,1级说明,Lv1 text,满级效果,满级说明,Max-level text,卡图
+PassiveSkill_0000,全糖主义,Full Sugar,5,全弹药通用,Works with any ammo,"damage,0.15",基础伤害 +15%,Base DMG +15%,"damage,0.75",基础伤害 +75%,Base DMG +75%,spr_dungeon_passiveSkill_0000
+PassiveSkill_0003,超大杯,Super Size,5,全弹药通用,Works with any ammo,"size,0.2",弹体体积 +20%,Projectile Size +20%,"size,1",弹体体积 +100%,Projectile Size +100%,spr_dungeon_passiveSkill_0003
+PassiveSkill_0004,外带打包,Takeout,5,全弹药通用,Works with any ammo,"overheatingDescentSpeed,0.2",散热速率 +20%,Cooling Rate +20%,"overheatingDescentSpeed,1",散热速率 +100%,Cooling Rate +100%,spr_dungeon_passiveSkill_0004
+PassiveSkill_0005,神奇吸管,Magic Straw,5,全弹药通用,Works with any ammo,"bulletSpeed,0.25",子弹速度 +25%,Projectile Speed +25%,"bulletSpeed,1.25",子弹速度 +125%,Projectile Speed +125%,spr_dungeon_passiveSkill_0005
+PassiveSkill_0006,7分甜,Sweet Spot,5,全弹药通用,Works with any ammo,"criticalChance,0.05",暴击率 +5%,Crit Chance +5%,"criticalChance,0.25",暴击率 +25%,Crit Chance +25%,spr_dungeon_passiveSkill_0006
+PassiveSkill_0008,浓缩萃取,Espresso Shot,5,全弹药通用,Works with any ammo,"damage,0.3:shootingSpeed,-0.15",基础伤害 +30%；射速 -15%,Base DMG +30%; Fire Rate -15%,"damage,1.5:shootingSpeed,-0.2",基础伤害 +150%；射速 -20%,Base DMG +150%; Fire Rate -20%,spr_dungeon_passiveSkill_0008
+PassiveSkill_0009,雪克壶,Shaker,5,全弹药通用,Works with any ammo,"knockbackSpeed,0.3",击退力 +30%,Knockback +30%,"knockbackSpeed,1.5",击退力 +150%,Knockback +150%,spr_dungeon_passiveSkill_0009
+PassiveSkill_0031,实心口感,Heavy Chew,5,仅限Q弹类弹药,Chewy ammo only,"knockbackSpeed,0.3",击退力 +30%,Knockback +30%,"knockbackSpeed,2",击退力 +200%,Knockback +200%,spr_dungeon_passiveSkill_0031
+PassiveSkill_0034,弹力球,Bouncy Ball,5,仅限Q弹类、果冻类弹药,"Chewy, Jelly ammo only","reboundDamageIncrease,0.1",弹射增伤 +10%,Bounce DMG +10%,"reboundDamageIncrease,0.5",弹射增伤 +50%,Bounce DMG +50%,spr_dungeon_passiveSkill_0034
+PassiveSkill_0036,脆波波,Popping Bobo,5,仅限啵啵,Bobo only,"criticalChance,0.05",暴击率 +5%,Crit Chance +5%,"criticalChance,0.25",暴击率 +25%,Crit Chance +25%,spr_dungeon_passiveSkill_0036
+PassiveSkill_0038,坨了,Clumped,5,仅限Q弹类弹药,Chewy ammo only,"doubleShooting_chewies,0.2",连发概率 +20%,2-Tap Chance +20%,"doubleShooting_chewies,1",连发概率 +100%,2-Tap Chance +100%,spr_dungeon_passiveSkill_0038
+PassiveSkill_0042,整块椰果,Whole Block,5,仅限果冻类弹药,Jelly ammo only,"size,0.2",弹体体积 +20%,Projectile Size +20%,"size,1.5",弹体体积 +150%,Projectile Size +150%,spr_dungeon_passiveSkill_0042
+PassiveSkill_0043,疯狂果冻,Crazy Jelly,5,仅限椰果,Coconut Jelly only,"reboundSpeedIncrease,0.05",弹射加速 +5%,Bounce Speed +5%,"reboundSpeedIncrease,0.25",弹射加速 +25%,Bounce Speed +25%,spr_dungeon_passiveSkill_0043
+PassiveSkill_0049,大勺子,Big Ladle,5,仅限颗粒类、粉末类弹药,"Bits, Powder ammo only","ballisticCount,2",弹道数量 +2,Projectile Count +2,"ballisticCount,12",弹道数量 +12,Projectile Count +12,spr_dungeon_passiveSkill_0049
+PassiveSkill_0050,精准投喂,Spoon-Fed,5,仅限颗粒类、粉末类弹药,"Bits, Powder ammo only","diffusionAngle,-0.15",散布角度 -15%,Spread -15%,"diffusionAngle,-1",散布角度 -100%,Spread -100%,spr_dungeon_passiveSkill_0050
+PassiveSkill_0051,爆汁,Juicy,5,仅限柚子粒,Pomelo Bits only,"explosionDelay,-0.5",引爆延迟 -0.5秒,Fuse Time -0.5s,"explosionDelay,-0.9",引爆延迟 -0.9秒,Fuse Time -0.9s,spr_dungeon_passiveSkill_0051
+PassiveSkill_0055,暴雨梨花,Needle Storm,5,仅限红豆、坚果碎,"Red Bean, Crushed Nuts only","ballisticCount,1",弹道数量 +1,Projectile Count +1,"ballisticCount,9",弹道数量 +9,Projectile Count +9,spr_dungeon_passiveSkill_0055
+PassiveSkill_0057,透心凉,Heart Piercer,5,仅限谷物类弹药,Grain ammo only,"penetrationTimes,1",穿透次数 +1,Pierce Count +1,"penetrationTimes,5",穿透次数 +5,Pierce Count +5,spr_dungeon_passiveSkill_0057
+PassiveSkill_0058,一口闷,Bottoms Up,5,仅限谷物类弹药,Grain ammo only,"firstHitDamageIncrease,0.2",首击增伤 +20%,1st Hit DMG +20%,"firstHitDamageIncrease,1",首击增伤 +100%,1st Hit DMG +100%,spr_dungeon_passiveSkill_0058
+PassiveSkill_0060,挑剔食客,Picky Eater,5,仅限青稞,Highland Barley only,"criticalChance,0.04",暴击率 +4%,Crit Chance +4%,"criticalChance,0.2",暴击率 +20%,Crit Chance +20%,spr_dungeon_passiveSkill_0060
+PassiveSkill_0082,泼洒艺术,Splash Art,5,仅限副武器（饮料）,Sub-weapon (drinks) only,"splashProbability,0.05",溅射概率 +5%,Splash Chance +5%,"splashProbability,0.25",溅射概率 +25%,Splash Chance +25%,spr_dungeon_passiveSkill_0082
+PassiveSkill_0092,水花四溅,Splash Zone,5,仅限副武器（饮料）,Sub-weapon (drinks) only,"diffusionAngle_value,5",散布角度 +5度,Spread +5°,"diffusionAngle_value,90",散布角度 +90度,Spread +90°,spr_dungeon_passiveSkill_0092
+PassiveSkill_0095,外带杯,To-Go Cup,5,全弹药通用,Works with any ammo,"temporaryBuffDuration_liquid_puddle,0.5",离液残效 +0.5秒,Liquid Linger +0.5s,"temporaryBuffDuration_liquid_puddle,2",离液残效 +2秒,Liquid Linger +2s,spr_dungeon_passiveSkill_0095
+PassiveSkill_0097,水上漂,Hydroplane,5,全弹药通用,Works with any ammo,"moveSpeed_onLiquid,0.1",液面移速 +10%,Speed on Liquid +10%,"moveSpeed_onLiquid,0.5",液面移速 +50%,Speed on Liquid +50%,spr_dungeon_passiveSkill_0097
+PassiveSkill_0102,水冷系统,Water Cooling,5,全弹药通用,Works with any ammo,"heatDescentSpeed_onLiquid,0.2",液面冷却 +20%,Cooling on Liquid +20%,"heatDescentSpeed_onLiquid,0.8",液面冷却 +80%,Cooling on Liquid +80%,spr_dungeon_passiveSkill_0102
+PassiveSkill_0118,双球甜筒,Double Scoop,5,仅限软糯类弹药,Gooey ammo only,"ballisticCount,1:finalDamage,-0.4",弹道数量 +1；最终伤害 -40%,Projectile Count +1; Final DMG -40%,"ballisticCount,2",弹道数量 +2,Projectile Count +2,spr_dungeon_passiveSkill_0118
+PassiveSkill_0133,集束炸弹,Cluster Bomb,5,仅限爆珠类弹药,Popping ammo only,"explosionRange,0.1",爆炸范围 +10%,Explosion Radius +10%,"explosionRange,0.5",爆炸范围 +50%,Explosion Radius +50%,spr_dungeon_passiveSkill_0133
+PassiveSkill_0160,防腐剂,Preservatives,5,仅限果酱类弹药,Jam ammo only,"durationTerrain,1",残留时间 +1秒,Duration +1s,"durationTerrain,8",残留时间 +8秒,Duration +8s,spr_dungeon_passiveSkill_0160
+PassiveSkill_0170,落英缤纷,Flower Storm,5,仅限花草类弹药,Floral ammo only,"shootingSpeed,0.2",射速 +20%,Fire Rate +20%,"shootingSpeed,1.2",射速 +120%,Fire Rate +120%,spr_dungeon_passiveSkill_0170
+PassiveSkill_0171,狂风过境,Wind Gust,5,仅限花草类弹药,Floral ammo only,"amplitude,0.2",波动幅度 +20%,Wave Amplitude +20%,"amplitude,1",波动幅度 +100%,Wave Amplitude +100%,spr_dungeon_passiveSkill_0171
+PassiveSkill_0179,回旋镖,Boomerang,5,仅限花草类弹药,Floral ammo only,"bulletSpeed,0.1",子弹速度 +10%,Projectile Speed +10%,"bulletSpeed,0.5",子弹速度 +50%,Projectile Speed +50%,spr_dungeon_passiveSkill_0179
+PassiveSkill_0190,防狼喷雾,Pepper Spray,5,仅限粉末类弹药,Powder ammo only,"knockbackSpeed,0.3",击退力 +30%,Knockback +30%,"knockbackSpeed,2",击退力 +200%,Knockback +200%,spr_dungeon_passiveSkill_0190
+PassiveSkill_0195,广角喷头,Wide Nozzle,5,仅限粉末类弹药,Powder ammo only,"diffusionAngle,0.4",散布角度 +40%,Spread +40%,"diffusionAngle,2",散布角度 +200%,Spread +200%,spr_dungeon_passiveSkill_0195
+PassiveSkill_0218,喷气背包,Soda Jet,5,仅限奶盖类弹药,Foam ammo only,"recoilStrength,0.5",后坐力 +50%,Recoil +50%,"recoilStrength,2",后坐力 +200%,Recoil +200%,spr_dungeon_passiveSkill_0218
+PassiveSkill_0219,高压清洗,Power Wash,5,仅限奶盖类弹药,Foam ammo only,"knockbackSpeed,0.3",击退力 +30%,Knockback +30%,"knockbackSpeed,1.5",击退力 +150%,Knockback +150%,spr_dungeon_passiveSkill_0219

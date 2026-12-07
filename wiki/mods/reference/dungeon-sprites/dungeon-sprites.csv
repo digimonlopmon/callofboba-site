@@ -1,0 +1,529 @@
+﻿sprite,建议用途,Use,宽,高,帧数,原点x,原点y,每秒帧数,原版用在
+spr_dungeon_passiveSkill_0000,卡图,Card art,99,137,1,47,68,30,PassiveSkill_0000
+spr_dungeon_passiveSkill_0003,卡图,Card art,99,137,1,47,68,30,PassiveSkill_0003
+spr_dungeon_passiveSkill_0004,卡图,Card art,99,137,1,47,68,30,PassiveSkill_0004
+spr_dungeon_passiveSkill_0005,卡图,Card art,99,137,1,47,68,30,PassiveSkill_0005
+spr_dungeon_passiveSkill_0006,卡图,Card art,99,137,1,47,68,30,PassiveSkill_0006
+spr_dungeon_passiveSkill_0008,卡图,Card art,99,137,1,47,68,30,PassiveSkill_0008
+spr_dungeon_passiveSkill_0009,卡图,Card art,99,137,1,47,68,30,PassiveSkill_0009
+spr_dungeon_passiveSkill_0031,卡图,Card art,99,137,1,47,68,30,PassiveSkill_0031
+spr_dungeon_passiveSkill_0034,卡图,Card art,99,137,1,47,68,30,PassiveSkill_0034
+spr_dungeon_passiveSkill_0036,卡图,Card art,99,137,1,47,68,30,PassiveSkill_0036
+spr_dungeon_passiveSkill_0038,卡图,Card art,99,137,1,47,68,30,PassiveSkill_0038
+spr_dungeon_passiveSkill_0042,卡图,Card art,99,137,1,47,68,30,PassiveSkill_0042
+spr_dungeon_passiveSkill_0043,卡图,Card art,99,137,1,47,68,30,PassiveSkill_0043
+spr_dungeon_passiveSkill_0049,卡图,Card art,99,137,1,47,68,30,PassiveSkill_0049
+spr_dungeon_passiveSkill_0050,卡图,Card art,99,137,1,47,68,30,PassiveSkill_0050
+spr_dungeon_passiveSkill_0051,卡图,Card art,99,137,1,47,68,30,PassiveSkill_0051
+spr_dungeon_passiveSkill_0055,卡图,Card art,99,137,1,47,68,30,PassiveSkill_0055
+spr_dungeon_passiveSkill_0057,卡图,Card art,99,137,1,47,68,30,PassiveSkill_0057
+spr_dungeon_passiveSkill_0058,卡图,Card art,99,137,1,47,68,30,PassiveSkill_0058
+spr_dungeon_passiveSkill_0060,卡图,Card art,99,137,1,47,68,30,PassiveSkill_0060
+spr_dungeon_passiveSkill_0082,卡图,Card art,99,137,1,47,68,30,PassiveSkill_0082
+spr_dungeon_passiveSkill_0092,卡图,Card art,99,137,1,47,68,30,PassiveSkill_0092
+spr_dungeon_passiveSkill_0095,卡图,Card art,99,137,1,47,68,30,PassiveSkill_0095
+spr_dungeon_passiveSkill_0097,卡图,Card art,99,137,1,47,68,30,PassiveSkill_0097
+spr_dungeon_passiveSkill_0102,卡图,Card art,99,137,1,47,68,30,PassiveSkill_0102
+spr_dungeon_passiveSkill_0118,卡图,Card art,99,137,1,47,68,30,PassiveSkill_0118
+spr_dungeon_passiveSkill_0133,卡图,Card art,99,137,1,47,68,30,PassiveSkill_0133
+spr_dungeon_passiveSkill_0160,卡图,Card art,99,137,1,47,68,30,PassiveSkill_0160
+spr_dungeon_passiveSkill_0170,卡图,Card art,99,137,1,47,68,30,PassiveSkill_0170
+spr_dungeon_passiveSkill_0171,卡图,Card art,99,137,1,47,68,30,PassiveSkill_0171
+spr_dungeon_passiveSkill_0179,卡图,Card art,99,137,1,47,68,30,PassiveSkill_0179
+spr_dungeon_passiveSkill_0190,卡图,Card art,99,137,1,47,68,30,PassiveSkill_0190
+spr_dungeon_passiveSkill_0195,卡图,Card art,99,137,1,47,68,30,PassiveSkill_0195
+spr_dungeon_passiveSkill_0218,卡图,Card art,99,137,1,47,68,30,PassiveSkill_0218
+spr_dungeon_passiveSkill_0219,卡图,Card art,99,137,1,47,68,30,PassiveSkill_0219
+spr_terrain_bullet_cream,地形图（出现、循环、消失）,"Terrain sprite (appear, loop, vanish)",50,60,1,25,30,30,Bullets_0702
+spr_terrain_bullet_cream_appear,地形图（出现、循环、消失）,"Terrain sprite (appear, loop, vanish)",50,60,5,25,30,30,Bullets_0702
+spr_terrain_bullet_cream_disappear,地形图（出现、循环、消失）,"Terrain sprite (appear, loop, vanish)",50,60,19,25,30,30,Bullets_0702
+spr_terrain_bullet_grapeJam,地形图（出现、循环、消失）,"Terrain sprite (appear, loop, vanish)",108,56,1,48,35,12.5,Bullets_0500
+spr_terrain_bullet_grapeJam_appear,地形图（出现、循环、消失）,"Terrain sprite (appear, loop, vanish)",108,56,5,48,35,12.5,Bullets_0500
+spr_terrain_bullet_grapeJam_disappear,地形图（出现、循环、消失）,"Terrain sprite (appear, loop, vanish)",108,56,5,48,35,12.5,Bullets_0500
+spr_terrain_bullet_mangoJam,地形图（出现、循环、消失）,"Terrain sprite (appear, loop, vanish)",108,56,1,48,35,12.5,Bullets_0504
+spr_terrain_bullet_mangoJam_appear,地形图（出现、循环、消失）,"Terrain sprite (appear, loop, vanish)",108,56,5,48,35,12.5,Bullets_0504
+spr_terrain_bullet_mangoJam_disappear,地形图（出现、循环、消失）,"Terrain sprite (appear, loop, vanish)",108,56,5,48,35,12.5,Bullets_0504
+spr_terrain_bullet_mulberryJam,地形图（出现、循环、消失）,"Terrain sprite (appear, loop, vanish)",108,56,1,48,35,12.5,Bullets_0503
+spr_terrain_bullet_mulberryJam_appear,地形图（出现、循环、消失）,"Terrain sprite (appear, loop, vanish)",108,56,5,48,35,12.5,Bullets_0503
+spr_terrain_bullet_mulberryJam_disappear,地形图（出现、循环、消失）,"Terrain sprite (appear, loop, vanish)",108,56,5,48,35,12.5,Bullets_0503
+spr_terrain_bullet_passionFruitJam,地形图（出现、循环、消失）,"Terrain sprite (appear, loop, vanish)",108,56,1,48,35,12.5,Bullets_0501
+spr_terrain_bullet_passionFruitJam_appear,地形图（出现、循环、消失）,"Terrain sprite (appear, loop, vanish)",108,56,5,48,35,12.5,Bullets_0501
+spr_terrain_bullet_passionFruitJam_disappear,地形图（出现、循环、消失）,"Terrain sprite (appear, loop, vanish)",108,56,5,48,35,12.5,Bullets_0501
+spr_terrain_bullet_peachJam,地形图（出现、循环、消失）,"Terrain sprite (appear, loop, vanish)",108,56,1,48,35,12.5,Bullets_0502
+spr_terrain_bullet_peachJam_appear,地形图（出现、循环、消失）,"Terrain sprite (appear, loop, vanish)",108,56,5,48,35,12.5,Bullets_0502
+spr_terrain_bullet_peachJam_disappear,地形图（出现、循环、消失）,"Terrain sprite (appear, loop, vanish)",108,56,5,48,35,12.5,Bullets_0502
+spr_terrain_bullet_raspberryJam,地形图（出现、循环、消失）,"Terrain sprite (appear, loop, vanish)",108,56,1,48,35,12.5,Bullets_0505
+spr_terrain_bullet_raspberryJam_appear,地形图（出现、循环、消失）,"Terrain sprite (appear, loop, vanish)",108,56,5,48,35,12.5,Bullets_0505
+spr_terrain_bullet_raspberryJam_disappear,地形图（出现、循环、消失）,"Terrain sprite (appear, loop, vanish)",108,56,5,48,35,12.5,Bullets_0505
+spr_bullet_blackGlutinousRice,子弹图,Bullet sprite,10,7,1,5,3,30,Bullets_0351
+spr_bullet_boba,子弹图,Bullet sprite,26,26,1,13,13,30,Bullets_0200
+spr_bullet_bobo,子弹图,Bullet sprite,24,24,1,12,12,30,Bullets_0202
+spr_bullet_brownsugarBoba,子弹图,Bullet sprite,26,26,1,13,13,30,Bullets_0201
+spr_bullet_butterflyPeaFlowerPetal,子弹图,Bullet sprite,19,16,1,11,8,30,Bullets_0601
+spr_bullet_chestnutPaste,子弹图,Bullet sprite,28,28,4,14,14,10,Bullets_0402
+spr_bullet_coconutJelly,子弹图,Bullet sprite,49,49,48,23,23,10,Bullets_0250
+spr_bullet_cream,子弹图,Bullet sprite,13,12,5,6,6,30,Bullets_0702
+spr_bullet_crushedNuts,子弹图,Bullet sprite,9,10,1,4,4,30,Bullets_0301
+spr_bullet_grapeJam,子弹图,Bullet sprite,16,16,1,8,8,30,Bullets_0500
+spr_bullet_greenRiceBall,子弹图,Bullet sprite,19,19,1,9,9,30,Bullets_0204
+spr_bullet_herbalJelly,子弹图,Bullet sprite,49,49,48,23,23,10,Bullets_0251
+spr_bullet_highlandBarley,子弹图,Bullet sprite,10,9,1,5,4,30,Bullets_0350
+spr_bullet_lemonSlice,子弹图,Bullet sprite,37,37,1,18,18,30,Bullets_0550
+spr_bullet_mangoJam,子弹图,Bullet sprite,16,16,1,8,8,30,Bullets_0504
+spr_bullet_milkFoam,子弹图,Bullet sprite,6,6,1,3,3,30,Bullets_0700
+spr_bullet_milkFroth,子弹图,Bullet sprite,11,11,4,6,6,10,Bullets_0701
+spr_bullet_mint,子弹图,Bullet sprite,28,20,1,15,10,30,Bullets_0600
+spr_bullet_mochi,子弹图,Bullet sprite,30,30,8,15,15,10,Bullets_0400
+spr_bullet_mulberryJam,子弹图,Bullet sprite,16,16,1,8,8,30,Bullets_0503
+spr_bullet_osmanthusPetal,子弹图,Bullet sprite,9,8,1,5,4,30,Bullets_0603
+spr_bullet_passionFruitJam,子弹图,Bullet sprite,16,16,1,8,8,30,Bullets_0501
+spr_bullet_peachJam,子弹图,Bullet sprite,16,16,1,8,8,30,Bullets_0502
+spr_bullet_poppingBoba,子弹图,Bullet sprite,10,10,64,5,5,10,Bullets_0450
+spr_bullet_powder_hurtEntity,子弹图,Bullet sprite,16,16,1,8,8,30,Bullets_0650 Bullets_0651 Bullets_0652 Bullets_0653
+spr_bullet_pumpkinPaste,子弹图,Bullet sprite,28,28,4,14,14,10,Bullets_0403
+spr_bullet_raspberryJam,子弹图,Bullet sprite,16,16,1,8,8,30,Bullets_0505
+spr_bullet_redbean,子弹图,Bullet sprite,15,15,1,7,7,30,Bullets_0300
+spr_bullet_sago,子弹图,Bullet sprite,17,17,1,8,8,30,Bullets_0203
+spr_bullet_sakuraPetal,子弹图,Bullet sprite,14,11,1,7,5,30,Bullets_0602
+spr_bullet_taroPaste,子弹图,Bullet sprite,28,28,4,14,14,10,Bullets_0401
+spr_bullet_blackGlutinousRice_fire,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",39,17,4,6,8,10,Bullets_0351
+spr_bullet_blackGlutinousRice_hit_0,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",30,9,5,-12,4,10,Bullets_0351
+spr_bullet_blackGlutinousRice_hit_1,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",12,21,3,12,11,10,Bullets_0351
+spr_bullet_blackGlutinousRice_hit_2,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",12,20,3,12,10,10,Bullets_0351
+spr_bullet_blackGlutinousRice_hit_debris,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",5,5,7,2,2,30,Bullets_0351
+spr_bullet_boba_bounce_back,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",44,40,5,22,20,10,Bullets_0200
+spr_bullet_boba_bounce_front,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",44,40,5,22,20,10,Bullets_0200
+spr_bullet_boba_break,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",72,53,7,34,37,10,Bullets_0200
+spr_bullet_boba_fire,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",21,21,5,0,8,10,Bullets_0200
+spr_bullet_boba_hit,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",30,46,5,30,19,10,Bullets_0200
+spr_bullet_bobo_bounce_back,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",44,36,4,22,18,10,Bullets_0202
+spr_bullet_bobo_bounce_front,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",44,36,4,22,18,10,Bullets_0202
+spr_bullet_bobo_break,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",46,44,7,22,30,10,Bullets_0202
+spr_bullet_bobo_fire,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",16,19,5,0,8,10,Bullets_0202
+spr_bullet_bobo_hit,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",30,42,5,30,18,30,Bullets_0202
+spr_bullet_brownsugarBoba_bounce_back,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",44,40,5,22,20,10,Bullets_0201
+spr_bullet_brownsugarBoba_bounce_front,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",44,40,5,22,20,10,Bullets_0201
+spr_bullet_brownsugarBoba_break,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",72,58,7,36,34,10,Bullets_0201
+spr_bullet_brownsugarBoba_fire,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",21,21,5,0,8,10,Bullets_0201
+spr_bullet_brownsugarBoba_hit,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",30,46,5,30,19,10,Bullets_0201
+spr_bullet_brownsugarBoba_terrain,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",21,16,3,10,8,10,Bullets_0201
+spr_bullet_butterflyPeaFlowerPetal_fire_0,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",32,29,4,1,14,10,Bullets_0601
+spr_bullet_butterflyPeaFlowerPetal_fire_1,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",32,24,4,1,12,10,Bullets_0601
+spr_bullet_butterflyPeaFlowerPetal_fire_2,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",37,49,7,4,24,10,Bullets_0601
+spr_bullet_butterflyPeaFlowerPetal_fire_3,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",32,40,7,-5,17,10,Bullets_0601
+spr_bullet_butterflyPeaFlowerPetal_hit_0,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",20,21,5,10,10,10,Bullets_0601
+spr_bullet_butterflyPeaFlowerPetal_hit_1,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",23,22,6,10,10,10,Bullets_0601
+spr_bullet_chestnutPaste_explode,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",74,77,15,36,34,20,Bullets_0402
+spr_bullet_chestnutPaste_fire,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",22,22,5,0,9,10,Bullets_0402
+spr_bullet_chestnutPaste_legacy,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",66,53,10,33,26,10,Bullets_0402
+spr_bullet_chestnutPaste_spurting,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",189,54,15,86,35,20,Bullets_0402
+spr_bullet_chestnutPaste_start,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",35,28,2,18,14,20,Bullets_0402
+spr_bullet_chestnutPaste_trail_0,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",5,5,4,2,2,30,Bullets_0402
+spr_bullet_chestnutPaste_trail_1,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",6,6,5,3,3,30,Bullets_0402
+spr_bullet_chestnutPaste_trail_2,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",5,5,5,2,2,30,Bullets_0402
+spr_bullet_coconutJelly_destroy_0,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",25,31,5,15,16,30,Bullets_0250
+spr_bullet_coconutJelly_destroy_1,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",23,42,6,12,20,10,Bullets_0250
+spr_bullet_coconutJelly_fire,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",25,21,6,0,10,10,Bullets_0250
+spr_bullet_coconutJelly_hit,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",25,27,5,15,14,10,Bullets_0250
+spr_bullet_cream_explode,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",50,60,43,25,30,30,Bullets_0702
+spr_bullet_cream_explode_fire_0,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",51,52,19,29,26,30,Bullets_0702
+spr_bullet_cream_explode_fire_1,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",51,52,19,29,26,30,Bullets_0702
+spr_bullet_cream_explode_fire_10,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",51,52,19,27,26,30,Bullets_0702
+spr_bullet_cream_explode_fire_11,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",51,52,19,27,26,30,Bullets_0702
+spr_bullet_cream_explode_fire_12,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",51,52,19,27,26,30,Bullets_0702
+spr_bullet_cream_explode_fire_13,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",51,52,19,27,26,30,Bullets_0702
+spr_bullet_cream_explode_fire_14,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",51,52,19,27,26,30,Bullets_0702
+spr_bullet_cream_explode_fire_15,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",51,52,19,27,26,30,Bullets_0702
+spr_bullet_cream_explode_fire_2,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",51,52,19,29,26,30,Bullets_0702
+spr_bullet_cream_explode_fire_3,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",51,52,19,29,26,30,Bullets_0702
+spr_bullet_cream_explode_fire_4,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",51,52,19,28,26,30,Bullets_0702
+spr_bullet_cream_explode_fire_5,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",51,52,19,29,26,30,Bullets_0702
+spr_bullet_cream_explode_fire_6,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",51,52,19,29,26,30,Bullets_0702
+spr_bullet_cream_explode_fire_7,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",51,52,19,29,26,30,Bullets_0702
+spr_bullet_cream_explode_fire_8,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",51,52,19,27,26,30,Bullets_0702
+spr_bullet_cream_explode_fire_9,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",51,52,19,27,26,30,Bullets_0702
+spr_bullet_cream_fire,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",100,100,10,12,47,30,Bullets_0702
+spr_bullet_crushedNuts_fire,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",31,20,5,5,10,10,Bullets_0301
+spr_bullet_crushedNuts_hit_0,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",20,22,4,10,11,10,Bullets_0301
+spr_bullet_crushedNuts_hit_1,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",19,18,4,9,9,10,Bullets_0301
+spr_bullet_crushedNuts_hit_debris,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",5,5,7,0,0,30,Bullets_0301
+spr_bullet_crushedNuts_spawn,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",7,7,5,3,3,30,Bullets_0301
+spr_bullet_grapeJam_debris,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",108,56,6,48,33,12.5,Bullets_0500
+spr_bullet_grapeJam_explode,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",108,56,6,48,33,12.5,Bullets_0500
+spr_bullet_grapeJam_traction_0,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",220,176,5,110,88,10,Bullets_0500
+spr_bullet_grapeJam_traction_1,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",220,176,4,110,88,10,Bullets_0500
+spr_bullet_grapeJam_traction_mask_0,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",220,176,5,110,88,10,Bullets_0500
+spr_bullet_grapeJam_traction_mask_1,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",220,176,4,110,88,10,Bullets_0500
+spr_bullet_greenRiceBall_bounce_back,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",33,27,5,16,13,10,Bullets_0204
+spr_bullet_greenRiceBall_bounce_front,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",33,27,5,16,13,10,Bullets_0204
+spr_bullet_greenRiceBall_break,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",41,38,7,18,24,10,Bullets_0204
+spr_bullet_greenRiceBall_fire,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",22,22,5,0,9,10,Bullets_0204
+spr_bullet_greenRiceBall_hit,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",20,28,4,20,13,20,Bullets_0204
+spr_bullet_herbalJelly_debris,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",7,6,10,3,3,30,Bullets_0251
+spr_bullet_herbalJelly_fire,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",25,21,6,0,10,10,Bullets_0251
+spr_bullet_herbalJelly_hit,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",25,27,5,15,14,10,Bullets_0251
+spr_bullet_herbalJelly_spawn,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",12,12,6,6,6,30,Bullets_0251
+spr_bullet_highlandBarley_fire,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",39,17,4,6,8,10,Bullets_0350
+spr_bullet_highlandBarley_hit_0,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",30,9,5,-12,4,10,Bullets_0350
+spr_bullet_highlandBarley_hit_1,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",12,21,3,12,11,10,Bullets_0350
+spr_bullet_highlandBarley_hit_2,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",12,20,3,12,10,10,Bullets_0350
+spr_bullet_highlandBarley_hit_debris,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",5,5,7,2,2,30,Bullets_0350
+spr_bullet_lemonSlice_disappear,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",48,47,5,24,24,20,Bullets_0550
+spr_bullet_lemonSlice_fire_0,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",33,44,3,0,22,30,Bullets_0550
+spr_bullet_lemonSlice_fire_1,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",33,44,3,0,22,30,Bullets_0550
+spr_bullet_lemonSlice_fire_2,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",33,44,3,0,22,30,Bullets_0550
+spr_bullet_lemonSlice_highSpeed,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",43,43,6,21,22,20,Bullets_0550
+spr_bullet_lemonSlice_hit_0,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",39,39,4,19,19,10,Bullets_0550
+spr_bullet_lemonSlice_hit_1,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",39,39,4,19,19,10,Bullets_0550
+spr_bullet_lemonSlice_hit_2,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",39,39,4,19,19,10,Bullets_0550
+spr_bullet_lemonSlice_hit_3,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",39,39,4,19,19,10,Bullets_0550
+spr_bullet_lemonSlice_hit_4,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",39,39,4,19,19,10,Bullets_0550
+spr_bullet_lemonSlice_transition,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",43,43,6,21,22,20,Bullets_0550
+spr_bullet_mangoJam_debris,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",108,56,6,48,33,12.5,Bullets_0504
+spr_bullet_mangoJam_explode,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",108,56,6,48,33,12.5,Bullets_0504
+spr_bullet_mangoJam_landing,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",21,15,4,10,10,10,Bullets_0504
+spr_bullet_masala_debris_0,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",9,9,1,4,4,30,Bullets_0653
+spr_bullet_masala_debris_1,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",9,9,1,4,4,30,Bullets_0653
+spr_bullet_masala_debris_2,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",13,13,1,6,6,30,Bullets_0653
+spr_bullet_masala_debris_3,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",16,16,1,8,8,30,Bullets_0653
+spr_bullet_masala_debris_4,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",20,16,1,10,8,30,Bullets_0653
+spr_bullet_masala_debris_5,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",9,12,1,4,6,30,Bullets_0653
+spr_bullet_masala_debris_6,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",15,14,1,7,7,30,Bullets_0653
+spr_bullet_masala_debris_7,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",17,17,1,8,8,30,Bullets_0653
+spr_bullet_milkFoam_hit,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",8,8,2,4,4,10,Bullets_0700
+spr_bullet_milkFroth_destroy,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",14,14,3,6,7,30,Bullets_0701
+spr_bullet_milkFroth_effect_0,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",6,6,1,3,3,30,Bullets_0701
+spr_bullet_milkFroth_effect_1,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",8,8,2,4,4,10,Bullets_0701
+spr_bullet_milkFroth_fire,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",20,19,6,5,7,10,Bullets_0701
+spr_bullet_milkFroth_hit,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",16,16,4,8,8,10,Bullets_0701
+spr_bullet_mint_fire_0,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",32,29,4,1,14,10,Bullets_0600
+spr_bullet_mint_fire_1,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",32,24,4,1,12,10,Bullets_0600
+spr_bullet_mint_fire_2,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",37,49,7,4,24,10,Bullets_0600
+spr_bullet_mint_fire_3,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",32,40,7,-5,17,10,Bullets_0600
+spr_bullet_mint_hit_0,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",22,21,5,12,10,10,Bullets_0600
+spr_bullet_mint_hit_1,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",24,23,5,12,11,10,Bullets_0600
+spr_bullet_mochi_collision,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",28,26,12,14,13,10,Bullets_0400
+spr_bullet_mochi_explode,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",74,77,27,39,34,20,Bullets_0400
+spr_bullet_mochi_fire,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",22,22,5,0,9,10,Bullets_0400
+spr_bullet_mochi_legacy,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",66,53,10,33,26,10,Bullets_0400
+spr_bullet_mochi_spurting,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",189,54,27,86,35,20,Bullets_0400
+spr_bullet_mochi_start,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",34,26,2,17,13,20,Bullets_0400
+spr_bullet_mochi_trail_0,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",5,5,4,2,2,30,Bullets_0400
+spr_bullet_mochi_trail_1,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",6,6,5,3,3,30,Bullets_0400
+spr_bullet_mochi_trail_2,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",5,5,5,2,2,30,Bullets_0400
+spr_bullet_mulberryJam_debris,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",108,56,6,48,33,12.5,Bullets_0503
+spr_bullet_mulberryJam_explode,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",108,56,6,48,33,12.5,Bullets_0503
+spr_bullet_osmanthusPetal_fire_0,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",32,29,4,1,14,10,Bullets_0603
+spr_bullet_osmanthusPetal_fire_1,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",32,24,4,1,12,10,Bullets_0603
+spr_bullet_osmanthusPetal_fire_2,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",37,49,7,4,24,10,Bullets_0603
+spr_bullet_osmanthusPetal_fire_3,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",32,40,7,-5,17,10,Bullets_0603
+spr_bullet_osmanthusPetal_hit_0,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",13,15,5,8,8,10,Bullets_0603
+spr_bullet_osmanthusPetal_hit_1,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",15,14,5,8,7,10,Bullets_0603
+spr_bullet_passionFruitJam_debris,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",108,56,6,48,33,12.5,Bullets_0501
+spr_bullet_passionFruitJam_explode,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",108,56,6,48,33,12.5,Bullets_0501
+spr_bullet_peachJam_debris,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",108,56,6,48,33,12.5,Bullets_0502
+spr_bullet_peachJam_explode,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",108,56,6,48,33,12.5,Bullets_0502
+spr_bullet_peachJam_flash,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",12,16,2,6,8,10,Bullets_0502
+spr_bullet_pomeloBits_0,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",11,6,1,6,3,30,Bullets_0302
+spr_bullet_pomeloBits_1,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",11,6,1,6,3,30,Bullets_0302
+spr_bullet_pomeloBits_2,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",11,6,1,6,3,30,Bullets_0302
+spr_bullet_pomeloBits_3,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",11,6,1,6,3,30,Bullets_0302
+spr_bullet_pomeloBits_4,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",11,6,1,6,3,30,Bullets_0302
+spr_bullet_pomeloBits_explode,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",20,18,4,10,9,12.5,Bullets_0302
+spr_bullet_pomeloBits_fire,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",17,21,5,0,10,10,Bullets_0302
+spr_bullet_pomeloBits_spawn_0,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",11,6,2,6,3,10,Bullets_0302
+spr_bullet_pomeloBits_spawn_1,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",11,6,2,6,3,10,Bullets_0302
+spr_bullet_pomeloBits_spawn_2,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",11,6,2,6,3,10,Bullets_0302
+spr_bullet_pomeloBits_spawn_3,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",11,6,2,6,3,10,Bullets_0302
+spr_bullet_pomeloBits_spawn_4,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",11,6,2,6,3,10,Bullets_0302
+spr_bullet_poppingBoba_bounce_back,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",22,20,5,11,10,10,Bullets_0450
+spr_bullet_poppingBoba_bounce_front,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",22,20,5,11,10,10,Bullets_0450
+spr_bullet_poppingBoba_break_0,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",57,29,6,28,29,10,Bullets_0450
+spr_bullet_poppingBoba_break_1,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",59,23,6,29,23,10,Bullets_0450
+spr_bullet_poppingBoba_explode,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",41,37,6,20,21,12.5,Bullets_0450
+spr_bullet_poppingBoba_fire,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",22,22,5,0,9,10,Bullets_0450
+spr_bullet_poppingBoba_hit,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",17,26,5,17,13,10,Bullets_0450
+spr_bullet_pumpkinPaste_explode,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",74,77,15,36,33,20,Bullets_0403
+spr_bullet_pumpkinPaste_fire,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",22,22,5,0,9,10,Bullets_0403
+spr_bullet_pumpkinPaste_legacy,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",66,53,10,33,26,10,Bullets_0403
+spr_bullet_pumpkinPaste_spurting,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",189,54,15,86,35,20,Bullets_0403
+spr_bullet_pumpkinPaste_start,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",35,28,2,18,14,20,Bullets_0403
+spr_bullet_pumpkinPaste_trail_0,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",5,5,4,2,2,30,Bullets_0403
+spr_bullet_pumpkinPaste_trail_1,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",6,6,5,3,3,30,Bullets_0403
+spr_bullet_pumpkinPaste_trail_2,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",5,5,5,2,2,30,Bullets_0403
+spr_bullet_raspberryJam_debris,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",108,56,6,48,33,12.5,Bullets_0505
+spr_bullet_raspberryJam_explode,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",108,56,6,48,33,12.5,Bullets_0505
+spr_bullet_raspberryJam_flash,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",12,13,3,6,8,10,Bullets_0505
+spr_bullet_raspberryJam_landing,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",20,10,3,10,0,10,Bullets_0505
+spr_bullet_redbean_fire,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",31,25,5,0,12,10,Bullets_0300
+spr_bullet_redbean_hit_0,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",12,17,3,12,8,10,Bullets_0300
+spr_bullet_redbean_hit_1,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",27,23,3,13,11,10,Bullets_0300
+spr_bullet_redbean_hit_2,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",27,23,3,14,11,30,Bullets_0300
+spr_bullet_sago_bounce,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",18,16,3,8,9,30,Bullets_0203
+spr_bullet_sago_break,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",42,37,7,21,21,10,Bullets_0203
+spr_bullet_sago_fire,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",20,7,3,0,3,10,Bullets_0203
+spr_bullet_sago_hit,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",14,20,3,14,10,30,Bullets_0203
+spr_bullet_sakuraPetal_fire_0,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",57,49,4,17,23,10,Bullets_0602
+spr_bullet_sakuraPetal_fire_1,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",43,43,4,10,21,10,Bullets_0602
+spr_bullet_sakuraPetal_fire_2,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",96,59,7,48,29,10,Bullets_0602
+spr_bullet_sakuraPetal_fire_3,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",122,60,7,61,30,10,Bullets_0602
+spr_bullet_sakuraPetal_hit_0,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",35,35,5,17,17,10,Bullets_0602
+spr_bullet_sakuraPetal_hit_1,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",33,33,5,16,16,10,Bullets_0602
+spr_bullet_taroPaste_explode,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",97,84,15,51,41,20,Bullets_0401
+spr_bullet_taroPaste_fire,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",22,22,5,0,9,10,Bullets_0401
+spr_bullet_taroPaste_legacy,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",66,53,10,33,26,10,Bullets_0401
+spr_bullet_taroPaste_spurting,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",189,54,15,86,35,20,Bullets_0401
+spr_bullet_taroPaste_start,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",35,28,2,18,14,20,Bullets_0401
+spr_bullet_taroPaste_trail_0,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",5,5,4,2,2,10,Bullets_0401
+spr_bullet_taroPaste_trail_1,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",6,6,5,3,3,10,Bullets_0401
+spr_bullet_taroPaste_trail_2,子弹特效图（粒子、拖尾、命中）,"Bullet effect sprite (particles, trail, hit)",5,5,5,2,2,10,Bullets_0401
+spr_bullet_enemy,敌方子弹图,Enemy bullet sprite,8,8,1,4,4,30,
+spr_button_ingredient_blacktea,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",50,50,1,24,44,30,Bullets_0050
+spr_button_ingredient_butterflyPeaMilk,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",29,52,1,14,50,30,Bullets_0002
+spr_button_ingredient_ceylonBlackTea,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",36,41,1,18,39,30,Bullets_0055
+spr_button_ingredient_chestnutPaste,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",28,24,1,14,22,30,Bullets_0402
+spr_button_ingredient_cinnamonPowder,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",34,21,1,17,19,30,Bullets_0650
+spr_button_ingredient_coconutMilk,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",29,52,1,14,50,30,Bullets_0001
+spr_button_ingredient_coconutWater,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",33,42,1,16,40,30,Bullets_0101
+spr_button_ingredient_coffee,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",36,47,1,18,45,30,Bullets_0150
+spr_button_ingredient_cream,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",24,22,1,12,20,30,Bullets_0702
+spr_button_ingredient_duckShitAromaTea,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",36,41,1,18,39,30,Bullets_0056
+spr_button_ingredient_fourSeasonsSpringTea,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",36,41,1,18,39,30,Bullets_0054
+spr_button_ingredient_goldenOolongTea,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",36,41,1,18,39,30,Bullets_0052
+spr_button_ingredient_grapeJam,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",28,31,1,14,29,30,Bullets_0500
+spr_button_ingredient_jasmineTea,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",36,41,1,18,39,30,Bullets_0053
+spr_button_ingredient_longjingTea,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",36,41,1,18,39,30,Bullets_0057
+spr_button_ingredient_mangoJam,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",28,31,1,14,29,30,Bullets_0504
+spr_button_ingredient_masala,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",34,21,1,17,19,30,Bullets_0653
+spr_button_ingredient_matcha,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",50,50,1,25,44,30,Bullets_0051
+spr_button_ingredient_matchaPowder,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",34,21,1,17,19,30,Bullets_0652
+spr_button_ingredient_milk,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",60,60,1,30,55,30,Bullets_0000
+spr_button_ingredient_milkFoam,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",25,22,1,12,20,30,Bullets_0700
+spr_button_ingredient_milkFroth,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",24,22,1,12,20,30,Bullets_0701
+spr_button_ingredient_mochi,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",28,20,1,14,18,30,Bullets_0400
+spr_button_ingredient_mulberryJam,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",28,31,1,14,29,30,Bullets_0503
+spr_button_ingredient_orangeJuice,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",33,42,1,16,40,30,Bullets_0100
+spr_button_ingredient_passionFruitJam,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",28,31,1,14,29,30,Bullets_0501
+spr_button_ingredient_peachJam,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",28,31,1,14,29,30,Bullets_0502
+spr_button_ingredient_pumpkinPaste,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",28,24,1,14,22,30,Bullets_0403
+spr_button_ingredient_raspberryJam,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",28,31,1,14,29,30,Bullets_0505
+spr_button_ingredient_soybeanPowder,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",34,21,1,17,19,30,Bullets_0651
+spr_button_ingredient_taroPaste,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",28,24,1,14,22,30,Bullets_0401
+spr_button_ingredient_thaiTea,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",36,41,1,18,39,30,Bullets_0058
+spr_hardbody_blackGlutinousRice,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",17,24,1,8,12,30,Bullets_0351
+spr_hardbody_boba,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",30,30,1,15,15,15,Bullets_0200
+spr_hardbody_bobo,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",30,30,1,15,15,15,Bullets_0202
+spr_hardbody_brownsugarBoba,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",30,30,1,15,15,15,Bullets_0201
+spr_hardbody_butterflyPeaFlowerPetal,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",32,32,1,16,16,30,Bullets_0601
+spr_hardbody_coconutJelly,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",15,25,1,7,12,30,Bullets_0250
+spr_hardbody_crushedNuts,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",11,12,1,5,6,30,Bullets_0301
+spr_hardbody_greenRiceBall,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",23,23,1,11,11,30,Bullets_0204
+spr_hardbody_herbalJelly,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",20,29,1,10,14,15,Bullets_0251
+spr_hardbody_highlandBarley,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",19,23,1,9,11,30,Bullets_0350
+spr_hardbody_lemonSlice,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",43,43,1,21,21,30,Bullets_0550
+spr_hardbody_mint,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",27,27,1,13,13,30,Bullets_0600
+spr_hardbody_osmanthusPetal,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",22,22,1,11,11,30,Bullets_0603
+spr_hardbody_pomeloBits,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",13,23,1,6,11,30,Bullets_0302
+spr_hardbody_poppingBoba,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",30,30,1,15,15,15,Bullets_0450
+spr_hardbody_redbean,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",18,24,1,9,12,30,Bullets_0300
+spr_hardbody_sago,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",21,21,1,10,10,15,Bullets_0203
+spr_hardbody_sakuraPetal,枪图标（弹药台、书里的武器框）,"Gun icon (ammo pedestal, book weapon frame)",28,28,1,14,14,15,Bullets_0602
+spr_dungeon_Buff_0000,状态头顶图,Status icon,19,19,4,9,9,10,Buff_0000
+spr_dungeon_Buff_0003,状态头顶图,Status icon,45,52,9,22,38,10,Buff_0003
+spr_dungeon_Buff_0200,状态头顶图,Status icon,35,37,9,17,28,10,Buff_0200
+spr_dungeon_Buff_0201,状态头顶图,Status icon,25,25,9,12,22,10,Buff_0201
+spr_dungeon_buff_liquid,状态头顶图（可染色）,Status icon (tintable),33,35,9,16,31,10,Buff_0202 Buff_0203 Buff_0204 Buff_0205 Buff_0206 Buff_0207 …
+spr_dungeon_debuff_liquid,状态头顶图（可染色）,Status icon (tintable),32,36,9,16,27,10,Buff_0001 Buff_0002
+spr_item_backpackUpgrade,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3330
+spr_item_crop_barley,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2118
+spr_item_crop_blackRice,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2108
+spr_item_crop_blackberry,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2128
+spr_item_crop_butterflyPeaFlower,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2127
+spr_item_crop_ceylonBlackTea,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2126
+spr_item_crop_cherry,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2121
+spr_item_crop_chestnut,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2112
+spr_item_crop_cinnamonBark,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2142
+spr_item_crop_cocoaBeans,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2111
+spr_item_crop_coffeeBeans,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2110
+spr_item_crop_corn,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2122
+spr_item_crop_daHongPaoOolongTea,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2129
+spr_item_crop_duckPoopAromaOolong,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2130
+spr_item_crop_fourSeasonsSpringTea,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2103
+spr_item_crop_glutinousRice,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2116
+spr_item_crop_goldenOolongTea,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2102
+spr_item_crop_grape,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2117
+spr_item_crop_jasmineTea,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2124
+spr_item_crop_lemon,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2165
+spr_item_crop_longjingTea,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2123
+spr_item_crop_mango,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2163
+spr_item_crop_mint,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2105
+spr_item_crop_mulberry,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2131
+spr_item_crop_mungBean,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2113
+spr_item_crop_oats,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2120
+spr_item_crop_orange,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2162
+spr_item_crop_osmanthus,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2143
+spr_item_crop_passionFruit,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2160
+spr_item_crop_peach,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2166
+spr_item_crop_pecan,道具图标、拾取物图,"Item icon, pickup sprite",14,15,1,0,0,30,Items_2144
+spr_item_crop_pomelo,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2167
+spr_item_crop_pumpkin,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2115
+spr_item_crop_raspberry,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2125
+spr_item_crop_redbean,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2101
+spr_item_crop_rose,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2114
+spr_item_crop_soybean,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2109
+spr_item_crop_strawberry,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2106
+spr_item_crop_sugarCane,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2107
+spr_item_crop_tapioca,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2100
+spr_item_crop_taro,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2104
+spr_item_crop_wheat,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2119
+spr_item_fertilizer_basic,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_1906
+spr_item_fertilizer_basicGrowth,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_1903
+spr_item_fertilizer_basicMoisture,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_1900
+spr_item_fertilizer_deluxe,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_1908
+spr_item_fertilizer_deluxeGrowth,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_1905
+spr_item_fertilizer_deluxeMoisture,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_1902
+spr_item_fertilizer_quality,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_1907
+spr_item_fertilizer_qualityGrowth,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_1904
+spr_item_fertilizer_qualityMoisture,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_1901
+spr_item_fish_alligatorGar,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2816
+spr_item_fish_ancientCoin,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_4600
+spr_item_fish_arowana,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2815
+spr_item_fish_asianArowana,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2831
+spr_item_fish_bass,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2800
+spr_item_fish_brokenBottle,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3204
+spr_item_fish_carp,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2817
+spr_item_fish_catfish,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2832
+spr_item_fish_crab,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2819
+spr_item_fish_crawfish,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2822
+spr_item_fish_driftwood,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3207
+spr_item_fish_emptyCan,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3200
+spr_item_fish_flowerhornCichlid,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2818
+spr_item_fish_goldfish,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2806
+spr_item_fish_koi,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2814
+spr_item_fish_loach,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2813
+spr_item_fish_oldBoot,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3202
+spr_item_fish_plasticBag,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3203
+spr_item_fish_plasticCup,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3201
+spr_item_fish_shell,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_4500
+spr_item_fish_shrimp,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2821
+spr_item_fish_sturgeon,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2833
+spr_item_fish_taimen,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2834
+spr_item_fish_turtle,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2820
+spr_item_fish_watergrass,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3205
+spr_item_grinding_glutinousRiceFlour,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2601
+spr_item_grinding_tapiocaFlour,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2600
+spr_item_grinding_wheatFlour,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2602
+spr_item_ingredient_blackGlutinousRice,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_0122
+spr_item_ingredient_boba,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_0100
+spr_item_ingredient_bobo,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_0140
+spr_item_ingredient_brownsugarBoba,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_0101
+spr_item_ingredient_butterflyPeaFlowerPetal,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_0320
+spr_item_ingredient_chestnutPaste,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_0221
+spr_item_ingredient_cinnamonPowder,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_0302
+spr_item_ingredient_coconutJelly,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_0160
+spr_item_ingredient_coconutWater,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_0001
+spr_item_ingredient_crushedNuts,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_0360
+spr_item_ingredient_grapeJam,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_0200
+spr_item_ingredient_greenRiceBall,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_0251
+spr_item_ingredient_herbalJelly,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_0161
+spr_item_ingredient_highlandBarley,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_0123
+spr_item_ingredient_lemonSlice,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_0270
+spr_item_ingredient_mangoJam,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_0204
+spr_item_ingredient_masala,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_0303
+spr_item_ingredient_matchaPowder,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_0301
+spr_item_ingredient_mochi,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_0250
+spr_item_ingredient_mulberryJam,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_0203
+spr_item_ingredient_orangeJuice,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_0000
+spr_item_ingredient_osmanthusPetal,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_0322
+spr_item_ingredient_passionFruitJam,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_0201
+spr_item_ingredient_peachJam,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_0202
+spr_item_ingredient_pomeloBits,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_0340
+spr_item_ingredient_poppingBoba,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_0180
+spr_item_ingredient_pumpkinPaste,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_0222
+spr_item_ingredient_raspberryJam,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_0205
+spr_item_ingredient_sago,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_0121
+spr_item_ingredient_sakuraPetal,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_0321
+spr_item_ingredient_soybeanPowder,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_0300
+spr_item_ingredient_taroPaste,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_0220
+spr_item_ingredient_thaiTea,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_0050
+spr_item_placeables_deluxeSprinkler,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_5002
+spr_item_placeables_qualitySprinkler,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_5001
+spr_item_placeables_sprinkler,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_5000
+spr_item_quest_morningSpringWater,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_4611
+spr_item_quest_porcelainJar,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_4610
+spr_item_resource_twig,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3499
+spr_item_seed_barley,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2018
+spr_item_seed_blackRice,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2008
+spr_item_seed_blackberry,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2028
+spr_item_seed_butterflyPeaFlower,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2027
+spr_item_seed_ceylonBlackTea,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2026
+spr_item_seed_cherry,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2021
+spr_item_seed_chestnut,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2012
+spr_item_seed_cocoaBeans,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2011
+spr_item_seed_coffeeBeans,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2010
+spr_item_seed_corn,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2022
+spr_item_seed_daHongPaoOolongTea,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2029
+spr_item_seed_duckPoopAromaOolong,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2030
+spr_item_seed_fourSeasonTea,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2003
+spr_item_seed_glutinousRice,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2016
+spr_item_seed_grape,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2017
+spr_item_seed_jasmineTea,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2024
+spr_item_seed_longjingTea,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2023
+spr_item_seed_mint,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2005
+spr_item_seed_mulberry,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2031
+spr_item_seed_mungBean,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2013
+spr_item_seed_oats,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2020
+spr_item_seed_oolongTea,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2002
+spr_item_seed_pumpkin,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2015
+spr_item_seed_raspberry,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2025
+spr_item_seed_redbean,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2001
+spr_item_seed_rose,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2014
+spr_item_seed_soybean,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2009
+spr_item_seed_strawberry,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2006
+spr_item_seed_sugarCane,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2007
+spr_item_seed_tapioca,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2000
+spr_item_seed_taro,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2004
+spr_item_seed_wheat,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_2019
+spr_item_shop_bagonia,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3801
+spr_item_shop_bellflower,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3804
+spr_item_shop_blueStarFlower,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3802
+spr_item_shop_brownSugarSteamedBun,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3505
+spr_item_shop_cactus,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3806
+spr_item_shop_cakeRoll,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3700
+spr_item_shop_charSiuBao,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3500
+spr_item_shop_cupCake,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3701
+spr_item_shop_donut,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3702
+spr_item_shop_dryFriedGreenBeans,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3600
+spr_item_shop_envelopeAndStampSet,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3900
+spr_item_shop_fruitTart,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3703
+spr_item_shop_gerbera,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3805
+spr_item_shop_goldenBraisedDelights,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3602
+spr_item_shop_hotAndSourNoodles,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3603
+spr_item_shop_jasmine,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3808
+spr_item_shop_limeCheesecake,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3706
+spr_item_shop_macaron,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3704
+spr_item_shop_magazine,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3901
+spr_item_shop_mixedVegetableRiceBowl,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3608
+spr_item_shop_mushroomVeggieBun,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3504
+spr_item_shop_paoCai,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3605
+spr_item_shop_pickledPeppers,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3606
+spr_item_shop_redBeanBun,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3501
+spr_item_shop_rose,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3803
+spr_item_shop_scarfTShirt,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3906
+spr_item_shop_signatureRamen,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3601
+spr_item_shop_spicySichuanColdNoodles,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3604
+spr_item_shop_starrySkyBadge,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3902
+spr_item_shop_strawberryCake,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3705
+spr_item_shop_succulent,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3807
+spr_item_shop_sunflower,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3800
+spr_item_shop_tapiocaCandy,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3904
+spr_item_shop_tapiocaLeafTShirt,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3905
+spr_item_shop_taroSweetBun,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3502
+spr_item_shop_wallet,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3903
+spr_item_shop_xiaoLongBao,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3503
+spr_item_shop_zhongDumplings,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3607
+spr_item_starcrystalBoba,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3335
+spr_item_tools_fishingRod,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3315
+spr_item_tools_hoe,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3300
+spr_item_tools_pickaxe,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3310
+spr_item_tools_waterCan,道具图标、拾取物图,"Item icon, pickup sprite",16,16,1,0,0,30,Items_3305

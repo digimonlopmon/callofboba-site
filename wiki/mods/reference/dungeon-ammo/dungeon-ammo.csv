@@ -1,0 +1,51 @@
+﻿Bullet_ID,中文名,English,槽位,Type,类别,Type (en),图标 Sprite,子弹图,Damage0,FireCD,BulletSpeed,BulletRange,KnockbackSpeed0,HeatIncrement,BounceMaxTime,PenetrationTimes,BallisticCount,水洼状态 Buffs,水洼作用于
+Bullets_0000,牛奶,Milk,副武器,Liquid,饮料,Drink,spr_button_ingredient_milk,,0.1,0.1,1.75,,0.5,0.018,,,,Buff_0200,玩家
+Bullets_0001,椰奶,Coconut Milk,副武器,Liquid,饮料,Drink,spr_button_ingredient_coconutMilk,,0.1,0.1,1.75,,0.5,0.018,,,,Buff_0201,玩家
+Bullets_0002,蝶豆花奶,Butterfly Pea Milk,副武器,Liquid,饮料,Drink,spr_button_ingredient_butterflyPeaMilk,,0.1,0.1,2.1,,0.5,0.018,,,,Buff_0202,玩家
+Bullets_0050,红茶,Black Tea,副武器,Liquid,饮料,Drink,spr_button_ingredient_blacktea,,0.1,0.07,2.75,,0.5,0.02,,,,Buff_0203,玩家
+Bullets_0051,抹茶,Matcha,副武器,Liquid,饮料,Drink,spr_button_ingredient_matcha,,0.1,0.1,1.75,,0.5,0.018,,,,Buff_0001,敌人
+Bullets_0052,黄金乌龙,Golden Oolong Tea,副武器,Liquid,饮料,Drink,spr_button_ingredient_goldenOolongTea,,0.1,0.07,3.2,,0.5,0.01,,,,Buff_0204,玩家
+Bullets_0053,茉莉花茶,Jasmine Tea,副武器,Liquid,饮料,Drink,spr_button_ingredient_jasmineTea,,0.1,0.07,3,,0.5,0.02,,,,Buff_0205,玩家
+Bullets_0054,四季春茶,Four Seasons Spring Tea,副武器,Liquid,饮料,Drink,spr_button_ingredient_fourSeasonsSpringTea,,0.1,0.07,2.5,,0.5,0.018,,,,Buff_0206,玩家
+Bullets_0055,锡兰红茶,Ceylon Black Tea,副武器,Liquid,饮料,Drink,spr_button_ingredient_ceylonBlackTea,,0.1,0.07,2.4,,0.5,0.025,,,,Buff_0207,玩家
+Bullets_0056,鸭屎香茶,Duck Shit Aroma Tea,副武器,Liquid,饮料,Drink,spr_button_ingredient_duckShitAromaTea,,0.1,0.07,2.2,,0.5,0.02,,,,Buff_0208,玩家
+Bullets_0057,龙井茶,Longjing Tea,副武器,Liquid,饮料,Drink,spr_button_ingredient_longjingTea,,0.1,0.07,3.5,,0.5,0.022,,,,Buff_0209,玩家
+Bullets_0058,红标泰式茶,Thai Tea,副武器,Liquid,饮料,Drink,spr_button_ingredient_thaiTea,,0.1,0.1,1.75,,0.5,0.018,,,,Buff_0002,敌人
+Bullets_0100,橙汁,Orange Juice,副武器,Liquid,饮料,Drink,spr_button_ingredient_orangeJuice,,1,0.1,1.75,,0.5,0.018,,,,Buff_0003,敌人
+Bullets_0101,椰汁,Coconut Water,副武器,Liquid,饮料,Drink,spr_button_ingredient_coconutWater,,1,0.07,2,,0.5,0.015,,,,Buff_0210,玩家
+Bullets_0150,咖啡液,Coffee,副武器,Liquid,饮料,Drink,spr_button_ingredient_coffee,,1,0.07,2.4,,0.5,0.02,,,,Buff_0211,玩家
+Bullets_0200,珍珠,Boba,主武器,Chewies,Q弹类,Chewy,spr_hardbody_boba,spr_bullet_boba,2,0.5,1.5,,1,0.1,2,,1,,
+Bullets_0201,黑糖珍珠,Brown Sugar Boba,主武器,Chewies,Q弹类,Chewy,spr_hardbody_brownsugarBoba,spr_bullet_brownsugarBoba,2.5,0.5,1.2,,1,0.1,2,,1,,
+Bullets_0202,啵啵,Bobo,主武器,Chewies,Q弹类,Chewy,spr_hardbody_bobo,spr_bullet_bobo,1.5,0.5,3,,0.5,0.1,4,,1,,
+Bullets_0203,西米露,Sago,主武器,Chewies,Q弹类,Chewy,spr_hardbody_sago,spr_bullet_sago,1,1,2,,0.2,0.09,3,,3,,
+Bullets_0204,青团,Green Rice Ball,主武器,Chewies,Q弹类,Chewy,spr_hardbody_greenRiceBall,spr_bullet_greenRiceBall,2.5,0.5,1,,1.5,0.1,1,,1,,
+Bullets_0250,椰果,Coconut Jelly,主武器,Jelly,果冻类,Jelly,spr_hardbody_coconutJelly,spr_bullet_coconutJelly,1.2,0.3,6,,1,0.1,,,1,,
+Bullets_0251,仙草冻,Herbal Jelly,主武器,Jelly,果冻类,Jelly,spr_hardbody_herbalJelly,spr_bullet_herbalJelly,1,0.3,4,,1,0.1,,,1,,
+Bullets_0300,红豆,Red Bean,主武器,ShotGun,颗粒类,Bits,spr_hardbody_redbean,spr_bullet_redbean,1,0,6,60,2,1,,,2,,
+Bullets_0301,坚果碎,Crushed Nuts,主武器,ShotGun,颗粒类,Bits,spr_hardbody_crushedNuts,spr_bullet_crushedNuts,1,0,4,90,1,1,,,1,,
+Bullets_0302,柚子粒,Pomelo Bits,主武器,ShotGun,颗粒类,Bits,spr_hardbody_pomeloBits,,1,0,7,60,2,1,,,3,,
+Bullets_0350,青稞,Highland Barley,主武器,SniperGun,谷物类,Grain,spr_hardbody_highlandBarley,spr_bullet_highlandBarley,7,0,30,200,5,1,,0,1,,
+Bullets_0351,血糯米,Black Glutinous Rice,主武器,SniperGun,谷物类,Grain,spr_hardbody_blackGlutinousRice,spr_bullet_blackGlutinousRice,3.5,0,25,200,1.5,1,,3,1,,
+Bullets_0400,麻薯,Mochi,主武器,Paste,软糯类,Gooey,spr_button_ingredient_mochi,spr_bullet_mochi,5,0.5,0.35,,4,0.25,,,1,,
+Bullets_0401,芋泥,Taro Paste,主武器,Paste,软糯类,Gooey,spr_button_ingredient_taroPaste,spr_bullet_taroPaste,4,0.5,0.65,,3,0.3,,,1,,
+Bullets_0402,栗子泥,Chestnut Paste,主武器,Paste,软糯类,Gooey,spr_button_ingredient_chestnutPaste,spr_bullet_chestnutPaste,7,0.5,0.4,,8,0.4,,,1,,
+Bullets_0403,南瓜泥,Pumpkin Paste,主武器,Paste,软糯类,Gooey,spr_button_ingredient_pumpkinPaste,spr_bullet_pumpkinPaste,3,0.35,0.8,,2,0.2,,,1,,
+Bullets_0450,爆珠,Popping Boba,主武器,PoppingBoba,爆珠类,Popping,spr_hardbody_poppingBoba,spr_bullet_poppingBoba,2,0.5,1.5,,0,0.1,2,,1,,
+Bullets_0500,葡萄果酱,Grape Jam,主武器,Jam,果酱类,Jam,spr_button_ingredient_grapeJam,spr_bullet_grapeJam,5,0.5,3,100,1.5,0.3,,,1,,
+Bullets_0501,百香果酱,Passion Fruit Jam,主武器,Jam,果酱类,Jam,spr_button_ingredient_passionFruitJam,spr_bullet_passionFruitJam,3,0.5,3,100,1.5,0.3,,,1,,
+Bullets_0502,蜜桃果酱,Peach Jam,主武器,Jam,果酱类,Jam,spr_button_ingredient_peachJam,spr_bullet_peachJam,4,0.5,3,100,1.5,0.3,,,1,,
+Bullets_0503,桑葚果酱,Mulberry Jam,主武器,Jam,果酱类,Jam,spr_button_ingredient_mulberryJam,spr_bullet_mulberryJam,5,0.5,3,100,1.5,0.3,,,3,,
+Bullets_0504,芒果果酱,Mango Jam,主武器,Jam,果酱类,Jam,spr_button_ingredient_mangoJam,spr_bullet_mangoJam,6,0.5,2.5,100,1.5,0.3,1,,1,,
+Bullets_0505,覆盆子果酱,Raspberry Jam,主武器,Jam,果酱类,Jam,spr_button_ingredient_raspberryJam,spr_bullet_raspberryJam,4,0.5,3,100,1.5,0.3,,,1,,
+Bullets_0550,柠檬片,Lemon Slice,主武器,Slice,果片类,Slice,spr_hardbody_lemonSlice,spr_bullet_lemonSlice,0.3,0,3,180,1,1,,,3,,
+Bullets_0600,薄荷,Mint,主武器,Petal,花草类,Floral,spr_hardbody_mint,spr_bullet_mint,1.5,0.18,,,0.5,0.07,,,1,,
+Bullets_0601,蝶豆花碎,Butterfly Pea Flower Petal,主武器,Petal,花草类,Floral,spr_hardbody_butterflyPeaFlowerPetal,spr_bullet_butterflyPeaFlowerPetal,1,0.1,,,0.5,0.05,,,1,,
+Bullets_0602,樱花花瓣,Sakura Petal,主武器,Petal,花草类,Floral,spr_hardbody_sakuraPetal,spr_bullet_sakuraPetal,1,0.07,,,0.5,0.04,,,1,,
+Bullets_0603,桂花花碎,Osmanthus Petal,主武器,Petal,花草类,Floral,spr_hardbody_osmanthusPetal,spr_bullet_osmanthusPetal,0.7,0.05,,,0.5,0.03,,,1,,
+Bullets_0650,肉桂粉,Cinnamon Powder,主武器,Powder,粉末类,Powder,spr_button_ingredient_cinnamonPowder,spr_bullet_powder_hurtEntity,1,0,6,,1,1,,,5,,
+Bullets_0651,黄豆粉,Soybean Powder,主武器,Powder,粉末类,Powder,spr_button_ingredient_soybeanPowder,spr_bullet_powder_hurtEntity,0.7,0,5,,1,1,,,7,,
+Bullets_0652,抹茶粉,Matcha Powder,主武器,Powder,粉末类,Powder,spr_button_ingredient_matchaPowder,spr_bullet_powder_hurtEntity,1.5,0,7.5,,1,1,,,3,,
+Bullets_0653,玛莎拉,Masala,主武器,Powder,粉末类,Powder,spr_button_ingredient_masala,spr_bullet_powder_hurtEntity,1,0,3,,2.5,1,,,4,,
+Bullets_0700,奶盖,Milk Foam,主武器,Foam,奶盖类,Foam,spr_button_ingredient_milkFoam,,0.1,0,1,60,0.5,0.05,,,1,,
+Bullets_0701,奶泡,Milk Froth,主武器,Foam,奶盖类,Foam,spr_button_ingredient_milkFroth,spr_bullet_milkFroth,0.7,0.1,,,0.5,0.05,,,2,,
+Bullets_0702,奶油,Cream,主武器,Foam,奶盖类,Foam,spr_button_ingredient_cream,spr_bullet_cream,3,1,2,80,3,0.5,1,,5,,
