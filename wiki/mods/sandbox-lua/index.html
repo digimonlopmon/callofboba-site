@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en" data-lang="en" data-time="day" data-root="../../" data-title-zh="沙盒脚本指南 - 啵啵鸡物语 Wiki" data-title-en="Sandbox scripting guide - Call of Boba Wiki">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sandbox scripting guide - Call of Boba Wiki</title>
+<meta name="description" content="沙盒脚本指南 Sandbox scripting guide - 啵啵鸡物语 Wiki / Call of Boba Wiki">
+<link rel="canonical" href="https://callofboba.com/wiki/mods/sandbox-lua/">
+<link rel="icon" type="image/png" sizes="32x32" href="../../assets/favicon-32.png">
+<link rel="preload" href="../../assets/fonts/wiki-head.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/wiki.css">
+<script>
+(function(){var d=document,h=d.documentElement,l=null,q=/[?&]lang=(zh|en)(&|$)/.exec(location.search);
+try{if(q){l=q[1];localStorage.setItem('cob.lang',l);history.replaceState(null,'',location.pathname+location.hash)}
+else{l=localStorage.getItem('cob.lang')}}catch(e){if(q)l=q[1]}
+if(l!=='zh'&&l!=='en'){var n=(navigator.languages&&navigator.languages.length)?navigator.languages:[navigator.language||''];
+l='en';for(var i=0;i<n.length;i++){if(/^zh\b/i.test(n[i])){l='zh';break}}}
+h.lang=l==='zh'?'zh-CN':'en';h.setAttribute('data-lang',l);d.title=h.getAttribute('data-title-'+l)||d.title;
+var t=null;try{t=localStorage.getItem('cob.time')}catch(e){}
+if(t!=='day'&&t!=='night'){var hr=new Date().getHours();t=(hr>=19||hr<6)?'night':'day'}
+h.setAttribute('data-time',t);h.classList.add('js');})();
+</script>
+</head>
+<body class="mods">
+<a class="skip" href="#main"><span lang="zh">跳到正文</span><span lang="en">Skip to content</span></a>
+<header class="hud">
+<a class="hud-logo" href="../../../" aria-label="Back to main site"><span class="ic i1ecf38"></span><span class="f-head"><span lang="zh">啵啵鸡物语</span><span lang="en">Call of Boba</span></span></a>
+<a class="hud-wiki f-head" href="../../"><span>Wiki</span></a>
+<div class="search" role="search">
+<label class="sr-only" for="q"><span lang="zh">搜索</span><span lang="en">Search</span></label>
+<input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Search items, drinks, crops…" data-ph-zh="搜索物品、饮品、作物……" data-ph-en="Search items, drinks, crops…" data-none-zh="没有找到" data-none-en="No results" role="combobox" aria-expanded="false" aria-controls="q-res" aria-autocomplete="list">
+<ul id="q-res" class="q-res" role="listbox" hidden></ul>
+</div>
+<a class="hud-lang f-head" href="?lang=zh" data-lang-switch><span class="to-en" lang="en-US">English</span><span class="to-zh" lang="zh-CN">中文</span></a>
+<button type="button" class="lamp" id="lamp" aria-label="Switch day / night" data-label-zh="切换白天 / 夜晚" data-label-en="Switch day / night"><span class="ic ifb9c71 s-sm lamp-body"></span><span class="ic i0a2329 s-sm lamp-light"></span></button>
+</header>
+<main id="main" class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../../"><span>Wiki</span></a></li><li><a href="../"><span lang="zh">Mod 制作</span><span lang="en">Modding</span></a></li><li aria-current="page"><span lang="zh">沙盒脚本指南</span><span lang="en">Sandbox scripting guide</span></li></ol></nav>
+<h1 class="pt"><span lang="zh">沙盒脚本指南</span><span lang="en">Sandbox scripting guide</span></h1>
+<p lang="zh" class="lead">默认开启的安全 Lua 5.4 沙盒：写 <code>main.lua</code> 响应事件、画原版便签与窗口、加设置书选项、做模组联动与作者模式热重载。</p><p lang="en" class="lead">Default-on safe Lua 5.4 sandbox: write <code>main.lua</code> for gameplay events, vanilla-styled notes/windows, Settings Book options, inter-mod services, and author-mode hot reload.</p><section id="boundary" class="sec mods-sec" aria-labelledby="boundary-h"><h2 id="boundary-h"><span lang="zh">安全边界与默认开启范围</span><span lang="en">Security boundary and capabilities</span></h2><p lang="zh">在作品根目录添加 <code>main.lua</code> 并在 <code>manifest.json</code> 写 <code>&quot;entry&quot;: &quot;main.lua&quot;</code> 即可运行。脚本处于严格白名单沙盒中，玩家无需开启任何额外开关，导入勾选即可生效。</p><p lang="en">Add <code>main.lua</code> at your pack root and declare <code>&quot;entry&quot;: &quot;main.lua&quot;</code> in <code>manifest.json</code>. Scripts run inside a strictly whitelisted sandbox with no extra switches required.</p><ul class="guide-list"><li><span lang="zh"><strong>开放的游戏能力</strong>：事件监听、原版风格便签 HUD 与窗口、悬停提示、快捷键与手柄绑定、计时器与宿主监管协程、按存档与跨存档隔离存储、设置书「Mod」页自动面板、模组间服务与消息、本地/定位音效、自定义数据包条件/动作/占位符、多语言与常用工具库。</span><span lang="en"><strong>Game capabilities</strong>: lifecycle and shop events, vanilla-styled HUD notes and windows, tooltips, keyboard/gamepad bindings, timers and supervised coroutines, isolated per-save and cross-save storage, Settings Book &quot;Mod&quot; tab panels, inter-mod services and messaging, local/positional audio, custom DSL conditions/actions/tokens, localization and utilities.</span></li><li><span lang="zh"><strong>严格禁止高风险接口</strong>：无法访问 <code>os</code>、<code>io</code>、<code>debug</code>、<code>load</code>、<code>loadfile</code>、<code>dofile</code>、<code>package</code> 或原始 <code>coroutine</code>；禁止任意目录读写、联网、打开外部链接、改窗口、Steam 接口、本地动态库与反射挂钩。</span><span lang="en"><strong>Blocked by design</strong>: <code>os</code>, <code>io</code>, <code>debug</code>, <code>load</code>, <code>loadfile</code>, <code>dofile</code>, <code>package</code> and raw <code>coroutine</code> are unavailable; arbitrary file I/O, networking, opening URLs, window manipulation, Steam APIs, native libraries and reflection hooks are disabled.</span></li><li><span lang="zh"><strong>单包隔离与自动清理</strong>：每个脚本独立计指令与每帧耗时，出错仅隔离当前包；停用后自动清理 HUD、窗口、绑定、提示、音效与计时器，不污染主存档。</span><span lang="en"><strong>Isolation &amp; clean untick</strong>: each script has its own instruction and frame budget; errors isolate only that pack, and unticking cleans up HUDs, windows, keybinds, tooltips, voices and timers automatically.</span></li></ul></section><section id="minimal" class="sec mods-sec" aria-labelledby="minimal-h"><h2 id="minimal-h"><span lang="zh">最简示例</span><span lang="en">Minimal example</span></h2><pre class="mods-code" lang="zh"><code>local function draw_note()
+    local cups = api.save.get(&quot;cups&quot;, 0)
+    api.hud.set(&quot;cups_note&quot;, {
+        style = &quot;note&quot;,
+        anchor = &quot;top_right&quot;,
+        x = 16,
+        y = 74,
+        text = &quot;今日出杯：&quot; .. tostring(cups),
+    })
+end
+
+api.events.on(&quot;save_loaded&quot;, draw_note)
+api.events.on(&quot;day_start&quot;, function()
+    api.save.set(&quot;cups&quot;, 0)
+    draw_note()
+end)
+api.events.on(&quot;customer_served&quot;, function()
+    api.save.set(&quot;cups&quot;, api.save.get(&quot;cups&quot;, 0) + 1)
+    draw_note()
+end)
+api.on_disable(function()
+    api.hud.clear()
+end)</code></pre><pre class="mods-code" lang="en"><code>local function draw_note()
+    local cups = api.save.get(&quot;cups&quot;, 0)
+    api.hud.set(&quot;cups_note&quot;, {
+        style = &quot;note&quot;,
+        anchor = &quot;top_right&quot;,
+        x = 16,
+        y = 74,
+        text = &quot;Cups today: &quot; .. tostring(cups),
+    })
+end
+
+api.events.on(&quot;save_loaded&quot;, draw_note)
+api.events.on(&quot;day_start&quot;, function()
+    api.save.set(&quot;cups&quot;, 0)
+    draw_note()
+end)
+api.events.on(&quot;customer_served&quot;, function()
+    api.save.set(&quot;cups&quot;, api.save.get(&quot;cups&quot;, 0) + 1)
+    draw_note()
+end)
+api.on_disable(function()
+    api.hud.clear()
+end)</code></pre><p lang="zh">完整接口签名见<a href="../sandbox-api/">沙盒接口参考</a>，实机示范见 <code>osm.cozy_counter</code>、<code>osm.tea_timer_service</code> 与 <code>osm.shop_bell_ledger</code>。</p><p lang="en">See <a href="../sandbox-api/">Sandbox API reference</a> for full signatures and example packs <code>osm.cozy_counter</code>, <code>osm.tea_timer_service</code> and <code>osm.shop_bell_ledger</code>.</p></section><section id="deps-perf" class="sec mods-sec" aria-labelledby="deps-perf-h"><h2 id="deps-perf-h"><span lang="zh">版本依赖、界面与性能建议</span><span lang="en">Dependencies, UI and performance</span></h2><ul class="guide-list"><li><span lang="zh"><strong>SemVer 依赖与上限版本</strong>：在 <code>dependencies</code> 声明基础依赖，如需 <code>^1.0.0</code>/<code>~1.2.0</code> 区间或 <code>max_game_build</code>，可写在 <code>manifest.json</code> 的 <code>extra.openmod</code> 下。</span><span lang="en"><strong>SemVer &amp; max build</strong>: declare base <code>dependencies</code>, and place SemVer 2.0.0 ranges (<code>^1.0.0</code>, <code>~1.2.0</code>) or <code>max_game_build</code> under <code>extra.openmod</code>.</span></li><li><span lang="zh"><strong>复用原版框体与单像素比例</strong>：<code>api.hud</code> 与 <code>api.ui</code> 内置 <code>&quot;book&quot;</code>、<code>&quot;note&quot;</code>、<code>&quot;parchment&quot;</code> 原版九宫格框体，自动匹配中英文字体。</span><span lang="en"><strong>Use native frames</strong>: <code>api.hud</code> and <code>api.ui</code> provide original <code>&quot;book&quot;</code>, <code>&quot;note&quot;</code> and <code>&quot;parchment&quot;</code> frames with matching fonts and single pixel scale.</span></li><li><span lang="zh"><strong>保持每帧耗时在 0.5 ms 以内</strong>：优先使用事件驱动和保留式 <code>api.hud.set</code>；游戏中按 <code>F8</code> 可打开性能与日志面板，实时查看每个包的每帧耗时与峰值。</span><span lang="en"><strong>Stay under 0.5 ms/frame</strong>: prefer events and retained <code>api.hud.set</code>; press <code>F8</code> in-game to inspect per-mod frame time, peaks and logs.</span></li><li><span lang="zh">**作者模式（<code>--openmod-author</code>）**：启动参数加 <code>--openmod-author</code> 可开启单模组热重载（改 <code>.lua</code> 自动重载、出错自动回滚）、自定义控制台命令与 <code>openmod/openmod-log.txt</code> 轮转日志。</span><span lang="en">**Author mode (<code>--openmod-author</code>)**: enables single-mod <code>.lua</code> hot reload (with automatic rollback on syntax/runtime errors), custom console commands and <code>openmod/openmod-log.txt</code> logging.</span></li></ul></section><nav class="navbox" id="nb-mods" aria-labelledby="nb-mods-h"><h2 class="nb-title" id="nb-mods-h"><span lang="zh">Mod 制作的全部页面</span><span lang="en">All modding pages</span></h2><div class="nb-group"><h3 class="nb-h"><span lang="zh">入门</span><span lang="en">Getting started</span></h3><ul class="nb-list"><li><a href="../install/"><span lang="zh">安装与管理</span><span lang="en">Install &amp; manage</span></a></li><li><a href="../pack-basics/"><span lang="zh">作品包基础</span><span lang="en">Pack basics</span></a></li><li><a href="../examples/"><span lang="zh">示范作品包</span><span lang="en">Example packs</span></a></li></ul></div><div class="nb-group"><h3 class="nb-h"><span lang="zh">替换包</span><span lang="en">Replacement packs</span></h3><ul class="nb-list"><li><a href="../customer-body/"><span lang="zh">客人身体图</span><span lang="en">Customer body art</span></a></li><li><a href="../hd-art/"><span lang="zh">高清图</span><span lang="en">HD art</span></a></li><li><a href="../guest-book/"><span lang="zh">客人图鉴图</span><span lang="en">Guest Book picture</span></a></li><li><a href="../checkout-body/"><span lang="zh">结算身体动作</span><span lang="en">Checkout body reaction</span></a></li><li><a href="../checkout-head/"><span lang="zh">结算头顶反应</span><span lang="en">Checkout head reaction</span></a></li><li><a href="../checkout-sound/"><span lang="zh">结算音效</span><span lang="en">Checkout sound</span></a></li><li><a href="../customer-example/"><span lang="zh">客人替换完整示例</span><span lang="en">Customer pack example</span></a></li><li><a href="../portraits/"><span lang="zh">立绘替换</span><span lang="en">Portraits</span></a></li><li><a href="../text/"><span lang="zh">文本替换</span><span lang="en">Text</span></a></li><li><a href="../sound/"><span lang="zh">声音和音乐</span><span lang="en">Sound and music</span></a></li></ul></div><div class="nb-group"><h3 class="nb-h"><span lang="zh">新内容</span><span lang="en">New content</span></h3><ul class="nb-list"><li><a href="../drinks/"><span lang="zh">新饮品</span><span lang="en">New drinks</span></a></li><li><a href="../drinks-walkthrough/"><span lang="zh">最小新饮品</span><span lang="en">Smallest new drink</span></a></li><li><a href="../drinks-items/"><span lang="zh">物品与配料</span><span lang="en">Items and ingredients</span></a></li><li><a href="../drinks-cups/"><span lang="zh">新杯子</span><span lang="en">New cups</span></a></li><li><a href="../drinks-menu/"><span lang="zh">菜单与制作顺序</span><span lang="en">Menu and step order</span></a></li><li><a href="../drinks-processing/"><span lang="zh">加工工序</span><span lang="en">Processing</span></a></li><li><a href="../drinks-shops/"><span lang="zh">商店与货架</span><span lang="en">Shops and shelf</span></a></li><li><a href="../customers/"><span lang="zh">新客人</span><span lang="en">New customers</span></a></li><li><a href="../customer-dialogue/"><span lang="zh">对话与特别请求</span><span lang="en">Dialogue &amp; requests</span></a></li><li><a href="../staff/"><span lang="zh">新店员与天赋</span><span lang="en">Staff &amp; talents</span></a></li><li><a href="../business-rules/"><span lang="zh">经营规则</span><span lang="en">Business rules</span></a></li><li><a href="../lua/"><span lang="zh">可选的 Lua</span><span lang="en">Optional Lua</span></a></li></ul></div><div class="nb-group"><h3 class="nb-h"><span lang="zh">梦境地牢</span><span lang="en">Dreamland dungeon</span></h3><ul class="nb-list"><li><a href="../dungeon/"><span lang="zh">地牢包总览</span><span lang="en">Dungeon overview</span></a></li><li><a href="../dungeon-guns/"><span lang="zh">枪</span><span lang="en">Guns</span></a></li><li><a href="../dungeon-bullets/"><span lang="zh">子弹与图样</span><span lang="en">Bullets &amp; patterns</span></a></li><li><a href="../dungeon-cards/"><span lang="zh">卡片</span><span lang="en">Cards</span></a></li><li><a href="../dungeon-items/"><span lang="zh">道具与拾取物</span><span lang="en">Items &amp; pickups</span></a></li><li><a href="../dungeon-liquids/"><span lang="zh">液体、地形、状态</span><span lang="en">Liquids, terrains, statuses</span></a></li><li><a href="../dungeon-components/"><span lang="zh">组件与卡池</span><span lang="en">Components &amp; pools</span></a></li><li><a href="../dungeon-lua/"><span lang="zh">Lua 与调原版数字</span><span lang="en">Lua &amp; tuning</span></a></li><li><a href="../dungeon-saves/"><span lang="zh">存档、上限与拒绝原因</span><span lang="en">Saves, limits &amp; refusals</span></a></li></ul></div><div class="nb-group"><h3 class="nb-h"><span lang="zh">进阶扩展与生态</span><span lang="en">Expanded modding &amp; ecosystem</span></h3><ul class="nb-list"><li><a href="../content-patcher/"><span lang="zh">内容补丁</span><span lang="en">Content Patcher</span></a></li><li><a href="../town-content/"><span lang="zh">城镇内容</span><span lang="en">Town content</span></a></li><li><span aria-current="page"><strong><span lang="zh">沙盒脚本指南</span><span lang="en">Sandbox scripting</span></strong></span></li><li><a href="../sandbox-api/"><span lang="zh">沙盒接口参考</span><span lang="en">Sandbox API</span></a></li><li><a href="../manager-ecosystem/"><span lang="zh">管理器与安全启动</span><span lang="en">Manager &amp; safe start</span></a></li><li><a href="../ai-guide/"><span lang="zh">AI 制作 Mod</span><span lang="en">AI mod guide</span></a></li></ul></div><div class="nb-group"><h3 class="nb-h"><span lang="zh">参考</span><span lang="en">Reference</span></h3><ul class="nb-list"><li><a href="../reference/"><span lang="zh">参考表</span><span lang="en">Reference tables</span></a></li><li><a href="../refusals/"><span lang="zh">拒绝原因</span><span lang="en">Refusal reasons</span></a></li><li><a href="../verification/"><span lang="zh">验证情况</span><span lang="en">Verification</span></a></li><li><a href="../versions/"><span lang="zh">版本与迁移</span><span lang="en">Versions &amp; migration</span></a></li></ul></div></nav>
+</main>
+<footer class="foot"><p><span lang="zh">内容对应 Ver.0.0.4.7</span><span lang="en">Content matches Ver.0.0.4.7</span> · <a href="../../../"><span lang="zh">官网</span><span lang="en">Main site</span></a> · <a href="https://store.steampowered.com/app/2342690/" rel="noopener" target="_blank"><span lang="zh">Steam 商店页</span><span lang="en">Steam store page</span></a></p><p><span lang="zh">本页像素画面均取自游戏实机。</span><span lang="en">All pixel art on this page comes straight from the game.</span></p><p><span>© 2026 面包柿工作室 Tomatoast · Call of Boba / 啵啵鸡物语</span></p></footer>
+<script src="../../assets/wiki.js" defer></script>
+</body>
+</html>
